@@ -467,26 +467,26 @@ def build_readme(portals: list[dict[str, Any]], totals: dict[str, Any], updated_
             lines.append(f"- **{sec['heading']}**: {featured_inline}")
 
         lines.append("")
-        lines.append(
-            f"<details>\n<summary>Ver los {len(p['practice_banks'])} bancos de práctica de {p['name']}</summary>\n"
-        )
+        lines.append(f"**Todas las páginas de {p['name']} ({p['urls_count']}):**")
+        lines.append("")
+        lines.append("| Idioma | Ámbito / Tipo | Página |")
+        lines.append("| :---: | :--- | :--- |")
+        for hub in p["language_hubs"]:
+            lines.append(f"| `{hub['lang']}` | Portada | [{escape_md_cell(hub['label'])}]({hub['url']}) |")
+        for g in p["guides_and_tools"]:
+            lines.append(f"| `{g['lang']}` | Guía / Herramienta | [{escape_md_cell(g['title'])}]({g['url']}) |")
+        for sec in p["featured_sections"]:
+            for it in sec["items"]:
+                lines.append(f"| `{it['lang']}` | {escape_md_cell(sec['heading'])} | [{escape_md_cell(it['title'])}]({it['url']}) |")
 
         by_lang: dict[str, list[dict[str, str]]] = defaultdict(list)
         for bank in p["practice_banks"]:
             by_lang[bank["lang"]].append(bank)
 
         for lang in LANG_ORDER:
-            banks = by_lang.get(lang, [])
-            if not banks:
-                continue
-            lines.append(f"#### {LANG_NAMES.get(lang, lang)} (`{lang}`) — {len(banks)} bancos")
-            lines.append("")
-            for bank in banks:
-                prefix = f"**{bank['ambito']}** — " if bank["ambito"] else ""
-                lines.append(f"- {prefix}[{bank['title']}]({bank['url']})")
-            lines.append("")
-
-        lines.append("</details>")
+            for bank in by_lang.get(lang, []):
+                ambito = escape_md_cell(bank["ambito"]) or "General"
+                lines.append(f"| `{lang}` | {ambito} | [{escape_md_cell(bank['title'])}]({bank['url']}) |")
         lines.append("")
 
     lines.extend(
