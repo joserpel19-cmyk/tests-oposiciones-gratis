@@ -395,7 +395,7 @@ def build_readme(portals: list[dict[str, Any]], totals: dict[str, Any], updated_
         f"![URLs activas](https://img.shields.io/badge/URLs%20activas-{total_u}-0F766E?style=flat-square) "
         f"![Idiomas](https://img.shields.io/badge/Idiomas-{langs_badge}-4C1D95?style=flat-square) "
         f"![Gratis y sin registro](https://img.shields.io/badge/Acceso-100%25%20Gratis%20%C2%B7%20Sin%20registro-15803D?style=flat-square) "
-        f"[![Licencia MIT](https://img.shields.io/badge/Licencia-MIT-374151?style=flat-square)](LICENSE)",
+        f"[![Derechos reservados](https://img.shields.io/badge/Licencia-Todos%20los%20derechos%20reservados-374151?style=flat-square)](LICENSE)",
         "",
         "## Características comunes de los 6 portales",
         "",
@@ -403,7 +403,6 @@ def build_readme(portals: list[dict[str, Any]], totals: dict[str, Any], updated_
         "- **Preguntas con referencia legal y explicación**: cada respuesta incluye su justificación normativa, clínica o técnica.",
         "- **Progreso y repaso de fallos local**: el historial y la lista de *Mis fallos* se guardan únicamente en el navegador del usuario.",
         "- **Multilingüe**: cobertura en español (`ES`), inglés (`EN`), portugués (`PT`) y francés (`FR`) según especialidad y país.",
-        "- **Abiertos para buscadores e IA**: cada portal publica `sitemap.xml`, `feed.xml` y `llms.txt` actualizados.",
         "",
         "---",
         "",
@@ -421,8 +420,7 @@ def build_readme(portals: list[dict[str, Any]], totals: dict[str, Any], updated_
         )
     lines.append(
         f"| **Total red** | **6 verticales educativas** | **`{' · '.join(totals['languages'])}`** | "
-        f"**{totals['urls']}** | **{total_q}** | "
-        f"[JSON](data/portales.json) · [CSV](data/catalogo.csv) · [llms.txt](llms.txt) |"
+        f"**{totals['urls']}** | **{total_q}** | |"
     )
 
     lines.extend(
@@ -495,36 +493,6 @@ def build_readme(portals: list[dict[str, Any]], totals: dict[str, Any], updated_
         [
             "---",
             "",
-            "## Estructura del repositorio y datos abiertos",
-            "",
-            "```text",
-            "tests-oposiciones-gratis/",
-            "├── README.md                  # Directorio general de los 6 portales",
-            "├── llms.txt                   # Índice unificado de toda la red para LLMs",
-            "├── portales/                  # Fichas detalladas en tablas por portal",
-            "│   ├── testconducir.md",
-            "│   ├── leyesytest.md",
-            "│   ├── certioficios.md",
-            "│   ├── testsanidad.md",
-            "│   ├── testidiomas.md",
-            "│   └── testestudios.md",
-            "├── data/",
-            "│   ├── portales.json          # Catálogo estructurado (6 portales, 221 URLs)",
-            "│   └── catalogo.csv           # Tabla plana CSV con todas las URLs",
-            "├── scripts/",
-            "│   └── sync_directory.py      # Sincroniza el directorio desde los portales en vivo",
-            "├── CONTRIBUTING.md            # Cómo sugerir nuevos exámenes o reportar erratas",
-            "└── LICENSE                    # Licencia MIT",
-            "```",
-            "",
-            "### Actualizar el directorio automáticamente",
-            "",
-            "El catálogo se puede regenerar en cualquier momento consultando los `sitemap.xml` y `llms.txt` públicos de los 6 portales (requiere únicamente Python 3.10+, sin paquetes externos):",
-            "",
-            "```bash",
-            "python3 scripts/sync_directory.py",
-            "```",
-            "",
             "## Aviso orientativo y privacidad",
             "",
             "Los 6 portales recogidos en este directorio son **plataformas educativas independientes** y no están afiliados a la DGT, ministerios, servicios de salud, tribunales de oposiciones ni organismos certificadores oficiales. Verifica siempre las bases y la normativa vigente de tu convocatoria oficial.",
@@ -533,9 +501,9 @@ def build_readme(portals: list[dict[str, Any]], totals: dict[str, Any], updated_
             "",
             "## Contribuir y licencia",
             "",
-            "¿Detectas una actualización normativa, un enlace roto o quieres proponer un nuevo temario? Consulta [`CONTRIBUTING.md`](CONTRIBUTING.md) o abre un *Issue* en este repositorio.",
+            "¿Detectas una actualización normativa, un enlace roto o quieres proponer un nuevo temario? Abre un *Issue* en este repositorio.",
             "",
-            f"Este directorio y sus scripts de sincronización se publican bajo licencia [MIT](LICENSE). Última sincronización del catálogo: `{updated_date}`.",
+            f"© 2026 Todos los derechos reservados ([LICENSE](LICENSE)). Última sincronización del catálogo: `{updated_date}`.",
             "",
         ]
     )
@@ -617,23 +585,6 @@ def main() -> int:
         },
     }
 
-    # 1. data/portales.json
-    data_dir = ROOT / "data"
-    data_dir.mkdir(parents=True, exist_ok=True)
-    payload = {
-        "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "repository": "https://github.com/joserpel19-cmyk/tests-oposiciones-gratis",
-        "totals": totals,
-        "portals": portals,
-    }
-    (data_dir / "portales.json").write_text(
-        json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
-        encoding="utf-8",
-    )
-
-    # 2. data/catalogo.csv
-    csv_count = write_csv(data_dir / "catalogo.csv", portals)
-
     # 3. portales/<slug>.md
     portales_dir = ROOT / "portales"
     portales_dir.mkdir(parents=True, exist_ok=True)
@@ -643,12 +594,6 @@ def main() -> int:
             encoding="utf-8",
         )
 
-    # 4. llms.txt
-    (ROOT / "llms.txt").write_text(
-        build_unified_llms_txt(portals, totals),
-        encoding="utf-8",
-    )
-
     # 5. README.md
     (ROOT / "README.md").write_text(
         build_readme(portals, totals, updated_date),
@@ -657,13 +602,8 @@ def main() -> int:
 
     print(
         f"Listo: {totals['portals']} portales · {totals['urls']} URLs "
-        f"({csv_count} filas CSV) · {totals['questions']} preguntas verificadas."
+        f"· {totals['questions']} preguntas verificadas."
     )
-    if csv_count != totals["urls"]:
-        print(
-            f"Aviso: {csv_count} filas en CSV frente a {totals['urls']} URLs en sitemaps.",
-            file=sys.stderr,
-        )
     return 0
 
 

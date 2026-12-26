@@ -4,7 +4,7 @@
 
 > Directorio oficial y catálogo abierto de una red de **6 portales independientes de tests y simulacros gratuitos, sin registro y con explicaciones verificadas** para oposiciones, carnet de conducir DGT, sanidad (MIR/EIR/SNS), oficios y PRL, idiomas oficiales y acceso a la universidad (PAU/Selectividad).
 
-![Portales](https://img.shields.io/badge/Portales-6-0F172A?style=flat-square) ![Preguntas verificadas](https://img.shields.io/badge/Preguntas%20verificadas-5.739-1D4ED8?style=flat-square) ![URLs activas](https://img.shields.io/badge/URLs%20activas-321-0F766E?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN%20%C2%B7%20PT%20%C2%B7%20FR-4C1D95?style=flat-square) ![Gratis y sin registro](https://img.shields.io/badge/Acceso-100%25%20Gratis%20%C2%B7%20Sin%20registro-15803D?style=flat-square) [![Licencia MIT](https://img.shields.io/badge/Licencia-MIT-374151?style=flat-square)](LICENSE)
+![Portales](https://img.shields.io/badge/Portales-6-0F172A?style=flat-square) ![Preguntas verificadas](https://img.shields.io/badge/Preguntas%20verificadas-5.739-1D4ED8?style=flat-square) ![URLs activas](https://img.shields.io/badge/URLs%20activas-321-0F766E?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN%20%C2%B7%20PT%20%C2%B7%20FR-4C1D95?style=flat-square) ![Gratis y sin registro](https://img.shields.io/badge/Acceso-100%25%20Gratis%20%C2%B7%20Sin%20registro-15803D?style=flat-square) [![Derechos reservados](https://img.shields.io/badge/Licencia-Todos%20los%20derechos%20reservados-374151?style=flat-square)](LICENSE)
 
 ## Características comunes de los 6 portales
 
@@ -12,7 +12,6 @@
 - **Preguntas con referencia legal y explicación**: cada respuesta incluye su justificación normativa, clínica o técnica.
 - **Progreso y repaso de fallos local**: el historial y la lista de *Mis fallos* se guardan únicamente en el navegador del usuario.
 - **Multilingüe**: cobertura en español (`ES`), inglés (`EN`), portugués (`PT`) y francés (`FR`) según especialidad y país.
-- **Abiertos para buscadores e IA**: cada portal publica `sitemap.xml`, `feed.xml` y `llms.txt` actualizados.
 
 ---
 
@@ -26,7 +25,7 @@
 | [**TestSanidad**](https://testsanidad.pages.dev/) | Sanidad, MIR y Oposiciones SNS | `ES · EN` | 68 | 1.699 | [Catálogo](portales/testsanidad.md) · [sitemap](https://testsanidad.pages.dev/sitemap.xml) · [llms.txt](https://testsanidad.pages.dev/llms.txt) |
 | [**TestIdiomas**](https://testidiomas.pages.dev/) | Idiomas Oficiales (MCER) | `ES · EN` | 31 | 500 | [Catálogo](portales/testidiomas.md) · [sitemap](https://testidiomas.pages.dev/sitemap.xml) · [llms.txt](https://testidiomas.pages.dev/llms.txt) |
 | [**TestEstudios**](https://testestudios.pages.dev/) | Selectividad PAU y Acceso Universitario | `ES · EN` | 28 | 440 | [Catálogo](portales/testestudios.md) · [sitemap](https://testestudios.pages.dev/sitemap.xml) · [llms.txt](https://testestudios.pages.dev/llms.txt) |
-| **Total red** | **6 verticales educativas** | **`ES · EN · PT · FR`** | **321** | **5.739** | [JSON](data/portales.json) · [CSV](data/catalogo.csv) · [llms.txt](llms.txt) |
+| **Total red** | **6 verticales educativas** | **`ES · EN · PT · FR`** | **321** | **5.739** | |
 
 ## Herramientas, hubs y simulacros destacados
 
@@ -448,36 +447,6 @@ Practica gratis acceso a la universidad: Selectividad PAU España (Historia, Bio
 
 ---
 
-## Estructura del repositorio y datos abiertos
-
-```text
-tests-oposiciones-gratis/
-├── README.md                  # Directorio general de los 6 portales
-├── llms.txt                   # Índice unificado de toda la red para LLMs
-├── portales/                  # Fichas detalladas en tablas por portal
-│   ├── testconducir.md
-│   ├── leyesytest.md
-│   ├── certioficios.md
-│   ├── testsanidad.md
-│   ├── testidiomas.md
-│   └── testestudios.md
-├── data/
-│   ├── portales.json          # Catálogo estructurado (6 portales, 221 URLs)
-│   └── catalogo.csv           # Tabla plana CSV con todas las URLs
-├── scripts/
-│   └── sync_directory.py      # Sincroniza el directorio desde los portales en vivo
-├── CONTRIBUTING.md            # Cómo sugerir nuevos exámenes o reportar erratas
-└── LICENSE                    # Licencia MIT
-```
-
-### Actualizar el directorio automáticamente
-
-El catálogo se puede regenerar en cualquier momento consultando los `sitemap.xml` y `llms.txt` públicos de los 6 portales (requiere únicamente Python 3.10+, sin paquetes externos):
-
-```bash
-python3 scripts/sync_directory.py
-```
-
 ## Aviso orientativo y privacidad
 
 Los 6 portales recogidos en este directorio son **plataformas educativas independientes** y no están afiliados a la DGT, ministerios, servicios de salud, tribunales de oposiciones ni organismos certificadores oficiales. Verifica siempre las bases y la normativa vigente de tu convocatoria oficial.
@@ -486,6 +455,6 @@ Ninguno de los portales exige registro ni recopila cuentas de usuario: el progre
 
 ## Contribuir y licencia
 
-¿Detectas una actualización normativa, un enlace roto o quieres proponer un nuevo temario? Consulta [`CONTRIBUTING.md`](CONTRIBUTING.md) o abre un *Issue* en este repositorio.
+¿Detectas una actualización normativa, un enlace roto o quieres proponer un nuevo temario? Abre un *Issue* en este repositorio.
 
-Este directorio y sus scripts de sincronización se publican bajo licencia [MIT](LICENSE). Última sincronización del catálogo: `2026-12-26`.
+© 2026 Todos los derechos reservados ([LICENSE](LICENSE)). Última sincronización del catálogo: `2026-12-26`.
