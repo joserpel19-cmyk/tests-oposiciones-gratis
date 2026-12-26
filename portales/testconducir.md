@@ -2,7 +2,7 @@
 
 > Practica gratis los 150 simulacros oficiales DGT (Coche B, Moto A1/A2, Camión C, Autobús D, Ciclomotor AM), catálogo visual de señales SVG y tests de conducir de 10 países.
 
-[![Visitar TestConducir](https://img.shields.io/badge/Abrir-TestConducir-164E63?style=flat-square)](https://testconducir.pages.dev/) ![URLs](https://img.shields.io/badge/URLs-84-0F766E?style=flat-square) ![Preguntas](https://img.shields.io/badge/Preguntas-1480-1D4ED8?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN%20%C2%B7%20PT%20%C2%B7%20FR-374151?style=flat-square)
+[![Visitar TestConducir](https://img.shields.io/badge/Abrir-TestConducir-164E63?style=flat-square)](https://testconducir.pages.dev/) ![URLs](https://img.shields.io/badge/URLs-139-0F766E?style=flat-square) ![Preguntas](https://img.shields.io/badge/Preguntas-2305-1D4ED8?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN%20%C2%B7%20PT%20%C2%B7%20FR-374151?style=flat-square)
 
 ⬅️ [Volver al directorio principal](../README.md) · [Web oficial](https://testconducir.pages.dev/) · [Sitemap XML](https://testconducir.pages.dev/sitemap.xml) · [llms.txt](https://testconducir.pages.dev/llms.txt) · [Feed RSS](https://testconducir.pages.dev/feed.xml)
 
@@ -31,9 +31,9 @@
 - [Simulacros DGT Autobús (Permiso D)](https://testconducir.pages.dev/dgt-autobus-permiso-d)
 - [Simulacros DGT Ciclomotor (Permiso AM)](https://testconducir.pages.dev/dgt-ciclomotor-permiso-am)
 
-## Bancos de práctica (70)
+## Bancos de práctica (125)
 
-### Español (`ES`) — 35 bancos
+### Español (`ES`) — 39 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -72,8 +72,12 @@
 | España | [Test DGT Ciclistas, Peatones y Usuarios Vulnerables: Adelantamiento y Prioridad](https://testconducir.pages.dev/es-dgt-ciclistas-peatones-vulnerables) |
 | España | [Test DGT Permiso C Camión: Tacógrafo Digital, Tiempos de Conducción y Estiba (2026)](https://testconducir.pages.dev/es-dgt-permiso-c-camion-tacografo) |
 | España | [Test DGT Permiso D Autobús: Transporte de Viajeros y Transporte Escolar (2026)](https://testconducir.pages.dev/es-dgt-permiso-d-autobus-viajeros) |
+| México | [Examen Teórico Licencia de Conducir México 2026 (Reglamento de Tránsito CDMX y Federal)](https://testconducir.pages.dev/mx-licencia-conducir-reglamento-2026) |
+| Argentina | [Examen Teórico Licencia Nacional de Conducir Argentina 2026 (Ley 24.449 y Alcohol Cero)](https://testconducir.pages.dev/ar-licencia-nacional-conducir-2026) |
+| México | [Señalamientos Viales y Manejo Defensivo en México (NOM-034 SICT — 2026)](https://testconducir.pages.dev/mx-senalamientos-manejo-defensivo) |
+| Colombia | [Código Nacional de Tránsito Colombia 2026: Señales, Prelación, Comparendos, SOAT y RTM](https://testconducir.pages.dev/co-normas-senales-transito-2026) |
 
-### English (`EN`) — 23 bancos
+### English (`EN`) — 72 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -100,8 +104,57 @@
 | USA · Colorado | [Colorado DMV Written Permit Practice Test (Driver Handbook — 2026)](https://testconducir.pages.dev/en/us-colorado-dmv) |
 | Ireland | [Ireland RSA Driver Theory Practice Test (Rules of the Road — 2026)](https://testconducir.pages.dev/en/ie-ndls-driver-theory) |
 | New Zealand | [New Zealand Road Code Practice Test (Class 1 Learner Licence — 2026)](https://testconducir.pages.dev/en/nz-road-code-learner) |
+| Germany | [Germany Führerschein Class B Driving Theory Practice — StVO (2026)](https://testconducir.pages.dev/en/de-german-driving-theory) |
+| United Kingdom | [UK DVSA Road Signs, Markings, Smart Motorways & Hazard Perception (2026)](https://testconducir.pages.dev/en/uk-dvsa-road-signs-hazards) |
+| Canada · BC | [Canada BC ICBC Class 7L Knowledge Test Practice — Learn to Drive Smart (2026)](https://testconducir.pages.dev/en/ca-bc-icbc-knowledge) |
+| Canada · Alberta | [Canada Alberta Class 7 Learner's Knowledge Test — Driver's Guide (2026)](https://testconducir.pages.dev/en/ca-alberta-class-7) |
+| Australia · Victoria | [Australia Victoria VicRoads Learner Permit Test — Road to Solo Driving (2026)](https://testconducir.pages.dev/en/au-victoria-vicroads-learner) |
+| Australia · Queensland | [Australia Queensland TMR PrepL Road Rules Practice — Your Keys to Driving (2026)](https://testconducir.pages.dev/en/au-queensland-prep-l) |
+| India | [India RTO Learner's Licence (LLR) Traffic Rules & Signs Test (2026)](https://testconducir.pages.dev/en/in-rto-learner-license) |
+| South Africa | [South Africa K53 Learner's Licence Practice Test — Rules, Signs & Controls (2026)](https://testconducir.pages.dev/en/za-k53-learners-licence) |
+| USA · Indiana | [Indiana BMV Permit Practice Test (Driver's Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-indiana-bmv) |
+| USA · Maryland | [Maryland MVA Permit Practice Test (Driver's Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-maryland-mva) |
+| USA · Oregon | [Oregon DMV Permit Practice Test (Oregon Driver Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-oregon-dmv) |
+| USA · Minnesota | [Minnesota DVS Permit Practice Test (Minnesota Driver's Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-minnesota-dvs) |
+| USA · Wisconsin | [Wisconsin DMV Permit Practice Test (Wisconsin Motorists' Handbook Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-wisconsin-dmv) |
+| USA · Missouri | [Missouri DOR Permit Practice Test (Missouri Driver Guide Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-missouri-dor) |
+| USA · Tennessee | [Tennessee DOS Permit Practice Test (Comprehensive Driver License Manual Exam — 2026)](https://testconducir.pages.dev/en/us-tennessee-dos) |
+| USA · South Carolina | [South Carolina DMV Permit Practice Test (SC Driver's Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-south-carolina-dmv) |
+| USA · Alabama | [Alabama ALEA Permit Practice Test (Alabama Driver Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-alabama-alea) |
+| USA · Louisiana | [Louisiana OMV Permit Practice Test (Class D & E Driver's Guide Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-louisiana-omv) |
+| USA · Kentucky | [Kentucky KYTC Permit Practice Test (Kentucky Driver Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-kentucky-kytc) |
+| USA · Connecticut | [Connecticut DMV Permit Practice Test (CT Driver's Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-connecticut-dmv) |
+| USA · Nevada | [Nevada DMV Permit Practice Test (Nevada Driver's Handbook Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-nevada-dmv) |
+| USA · Utah | [Utah DLD Written Practice Test (Utah Driver Handbook — 2026)](https://testconducir.pages.dev/en/us-utah-dld) |
+| USA · Iowa | [Iowa DOT Written Practice Test (Iowa Driver's Manual — 2026)](https://testconducir.pages.dev/en/us-iowa-dot) |
+| USA · Kansas | [Kansas DOR Written Practice Test (Kansas Driving Handbook — 2026)](https://testconducir.pages.dev/en/us-kansas-dor) |
+| USA · Oklahoma | [Oklahoma Driver Written Practice Test (Service Oklahoma Manual — 2026)](https://testconducir.pages.dev/en/us-oklahoma-dps) |
+| Japan | [Japan Driving Licence Theory Practice Test (JAF Rules of the Road — 2026)](https://testconducir.pages.dev/en/jp-japan-driving-theory) |
+| Singapore | [Singapore Basic Theory Test (BTT) Practice Exam — Highway Code (2026)](https://testconducir.pages.dev/en/sg-singapore-btt-theory) |
+| Netherlands | [Netherlands CBR Driving Theory Practice Exam (RVV 1990 — 2026)](https://testconducir.pages.dev/en/nl-netherlands-cbr-theory) |
+| Switzerland | [Switzerland ASA Driving Theory Practice Exam (SVG / VRV — 2026)](https://testconducir.pages.dev/en/ch-switzerland-asa-theory) |
+| USA · Alaska | [Alaska DMV Permit Practice Test (Alaska Driver Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-alaska-dmv) |
+| USA · Arkansas | [Arkansas DFA / ASP Permit Practice Test (Arkansas Driver License Study Guide — 2026)](https://testconducir.pages.dev/en/us-arkansas-dfa) |
+| USA · Delaware | [Delaware DMV Permit Practice Test (Delaware Driver Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-delaware-dmv) |
+| USA · Hawaii | [Hawaii DMV / HDOT Permit Practice Test (Hawaii Driver's Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-hawaii-dmv) |
+| USA · Idaho | [Idaho ITD Permit Practice Test (Idaho Driver's Handbook Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-idaho-itd) |
+| USA · Maine | [Maine BMV Permit Practice Test (Maine Motorist Handbook Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-maine-bmv) |
+| USA · Mississippi | [Mississippi DPS Permit Practice Test (Mississippi Driver's Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-mississippi-dps) |
+| USA · Montana | [Montana MVD Permit Practice Test (Montana Driver Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-montana-mvd) |
+| USA · Nebraska | [Nebraska DMV Permit Practice Test (Nebraska Driver's Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-nebraska-dmv) |
+| USA · New Hampshire | [New Hampshire DMV Permit Practice Test (NH Driver's Manual Knowledge Exam — 2026)](https://testconducir.pages.dev/en/us-new-hampshire-dmv) |
+| USA · New Mexico | [New Mexico MVD Written Practice Test (New Mexico Driver Manual — 2026)](https://testconducir.pages.dev/en/us-new-mexico-mvd) |
+| USA · North Dakota | [North Dakota DOT Written Practice Test (Noncommercial Driver License Manual — 2026)](https://testconducir.pages.dev/en/us-north-dakota-dot) |
+| USA · Rhode Island | [Rhode Island DMV Written Practice Test (Rhode Island Driver's Manual — 2026)](https://testconducir.pages.dev/en/us-rhode-island-dmv) |
+| USA · South Dakota | [South Dakota DPS Written Practice Test (Driver License Manual — 2026)](https://testconducir.pages.dev/en/us-south-dakota-dps) |
+| USA · Vermont | [Vermont DMV Written Practice Test (Vermont Driver's Manual — 2026)](https://testconducir.pages.dev/en/us-vermont-dmv) |
+| USA · West Virginia | [West Virginia DMV Written Practice Test (Driver's Licensing Handbook — 2026)](https://testconducir.pages.dev/en/us-west-virginia-dmv) |
+| USA · Wyoming | [Wyoming DOT Written Practice Test (Rules of the Road — 2026)](https://testconducir.pages.dev/en/us-wyoming-dot) |
+| Italy | [Italy Patente B Driving Theory Practice Test (Codice della Strada — 2026)](https://testconducir.pages.dev/en/it-italy-patente-b-theory) |
+| South Korea | [South Korea Driver's License Written Practice Test (KoROAD Road Traffic Act — 2026)](https://testconducir.pages.dev/en/kr-south-korea-driving-theory) |
+| UAE · Dubai | [UAE / Dubai RTA Driving Theory Practice Test (Light Motor Vehicle — 2026)](https://testconducir.pages.dev/en/ae-uae-dubai-rta-theory) |
 
-### Português (`PT`) — 8 bancos
+### Português (`PT`) — 9 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -113,8 +166,9 @@
 | Brasil | [Simulado DETRAN Brasil: Placas de Trânsito, Sinalização Viária e Gestos (2026)](https://testconducir.pages.dev/pt/br-detran-placas-sinalizacao) |
 | Brasil | [Simulado DETRAN Brasil: Primeiros Socorros, Meio Ambiente e Mecânica Básica (2026)](https://testconducir.pages.dev/pt/br-detran-primeiros-socorros-mecanica) |
 | Brasil | [Simulado DETRAN Brasil: Moto Categoria A, Capacete, Farol e Direção Segura (2026)](https://testconducir.pages.dev/pt/br-detran-moto-categoria-a) |
+| Brasil | [Simulado DETRAN Geral Completo 2026 (CTB, Direção Defensiva, Placas e Primeiros Socorros)](https://testconducir.pages.dev/pt/br-detran-simulado-geral-2026) |
 
-### Français (`FR`) — 4 bancos
+### Français (`FR`) — 5 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -122,6 +176,7 @@
 | Canada · Québec | [Examen Théorique SAAQ Québec Classe 5 — Code de la Sécurité Routière (2026)](https://testconducir.pages.dev/fr/ca-saaq-quebec-conduite) |
 | France | [Code de la Route France 2026 : Priorités, Alcoolémie, Vitesses et Permis à Points](https://testconducir.pages.dev/fr/fr-code-route-priorites-alcool) |
 | France | [Code de la Route France 2026 : Autoroutes, Éco-conduite, Crit'Air et Premiers Secours](https://testconducir.pages.dev/fr/fr-code-route-autoroute-ecoconduite) |
+| France | [Code de la Route France 2026 : Signalisation, Panneaux, Marquage au Sol et Feux](https://testconducir.pages.dev/fr/fr-code-route-signalisation-panneaux) |
 
 ---
 

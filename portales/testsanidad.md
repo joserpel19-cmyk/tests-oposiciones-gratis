@@ -2,7 +2,7 @@
 
 > Practica gratis el Examen MIR 2026–2027 (1.000 preguntas clínicas en 20 especialidades y 5 simulacros de 200 preguntas con netas +3/−1) además de Celador, TCAE, EIR y Leyes del SNS.
 
-[![Visitar TestSanidad](https://img.shields.io/badge/Abrir-TestSanidad-881337?style=flat-square)](https://testsanidad.pages.dev/) ![URLs](https://img.shields.io/badge/URLs-68-0F766E?style=flat-square) ![Preguntas](https://img.shields.io/badge/Preguntas-1699-1D4ED8?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN-374151?style=flat-square)
+[![Visitar TestSanidad](https://img.shields.io/badge/Abrir-TestSanidad-881337?style=flat-square)](https://testsanidad.pages.dev/) ![URLs](https://img.shields.io/badge/URLs-123-0F766E?style=flat-square) ![Preguntas](https://img.shields.io/badge/Preguntas-2524-1D4ED8?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN-374151?style=flat-square)
 
 ⬅️ [Volver al directorio principal](../README.md) · [Web oficial](https://testsanidad.pages.dev/) · [Sitemap XML](https://testsanidad.pages.dev/sitemap.xml) · [llms.txt](https://testsanidad.pages.dev/llms.txt) · [Feed RSS](https://testsanidad.pages.dev/feed.xml)
 
@@ -20,9 +20,9 @@
 - [Simulacro Completo Examen MIR #4 (200 preguntas · 20 especialidades — 2026–2027)](https://testsanidad.pages.dev/simulacro-mir-4)
 - [Simulacro Completo Examen MIR #5 (200 preguntas · 20 especialidades — 2026–2027)](https://testsanidad.pages.dev/simulacro-mir-5)
 
-## Bancos de práctica (60)
+## Bancos de práctica (115)
 
-### Español (`ES`) — 47 bancos
+### Español (`ES`) — 66 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -73,8 +73,27 @@
 | España · SNS | [Oposiciones Técnico en Anatomía Patológica y Citodiagnóstico (TEAP): Fijación, Parafina, Tinciones e IHQ](https://testsanidad.pages.dev/es-tecnico-anatomia-patologica-citodiagnostico) |
 | España · SNS | [Oposiciones Técnico en Radioterapia y Dosimetría (TSRD): LINAC, Braquiterapia, Radiobiología y ALARA](https://testsanidad.pages.dev/es-tecnico-radioterapia-dosimetria) |
 | España · SNS | [Podología Clínica y Oposiciones SNS: Biomecánica, Marcha, Pie Diabético y Quiropodología](https://testsanidad.pages.dev/es-podologia-clinica-oposiciones) |
+| Internacional | [Test Enfermería de Urgencias y UCI: Triaje, SVA (ERC), Vasoactivos, Ventilación y Sepsis (2026)](https://testsanidad.pages.dev/es-enfermeria-urgencias-uci-criticos) |
+| Internacional | [Test Electrocardiografía Clínica Básica (ECG): Ritmos, Bloqueos AV, SCA e Hiperpotasemia (2026)](https://testsanidad.pages.dev/es-electrocardiografia-basica-ecg) |
+| Internacional | [Test Farmacología Clínica y Seguridad del Paciente: Antídotos, Interacciones, Dosis y Farmacovigilancia (2026)](https://testsanidad.pages.dev/es-farmacologia-clinica-seguridad-paciente) |
+| Internacional · Español | [Casos Clínicos de Medicina Interna: Diagnóstico Diferencial, Cardiología, Neumología, Infecciosas, Endocrino y Nefrología (2026)](https://testsanidad.pages.dev/es-casos-clinicos-medicina-interna) |
+| Internacional · Español | [Enfermería Clínica: Úlceras por Presión (LPP), Escalas Braden/Norton, Curas en Ambiente Húmedo, Ostomías y Paciente Crónico (2026)](https://testsanidad.pages.dev/es-enfermeria-cuidados-cronicos-heridas) |
+| Internacional · Español | [Pediatría y Neonatología Clínica: Test de Apgar, Calendario Vacunal, Bronquiolitis, Fiebre sin Foco, Deshidratación y Lactancia (2026)](https://testsanidad.pages.dev/es-pediatria-neonatologia-clinica) |
+| Internacional · Español | [Geriatría y Cuidados Paliativos: Grandes Síndromes Geriátricos, Delirium, Escalera Analgésica OMS, Vía Subcutánea y Sedación Paliativa (2026)](https://testsanidad.pages.dev/es-geriatria-cuidados-paliativos) |
+| Internacional · Español | [Psicología Clínica y Psicoterapia Basada en la Evidencia: TCC, Ansiedad, Depresión, Evaluación y Entrevista Clínica (2026)](https://testsanidad.pages.dev/es-psicologia-clinica-terapia-conductual) |
+| Internacional · Español | [Nutrición Clínica y Deportiva: Hidratación, Suplementación con Evidencia (Creatina/Cafeína), Síndrome Metabólico y TCA (2026)](https://testsanidad.pages.dev/es-nutricion-clinica-deportiva) |
+| Internacional · Español | [Soporte Vital Avanzado y Trauma Prehospitalario (XABCDE, PHTLS): Torniquete, Neumotórax a Tensión, Hemotórax, TCE y Glasgow (2026)](https://testsanidad.pages.dev/es-soporte-vital-trauma-prehospitalario) |
+| Internacional · Español | [Protección Radiológica en Radiodiagnóstico (RD 1029/2022 y Criterios ALARA): Dosimetría, Zonas Vigiladas/Controladas, Blindajes y Radiobiología (2026)](https://testsanidad.pages.dev/es-proteccion-radiologica-radiodiagnostico) |
+| Internacional · Español | [Anestesiología, Reanimación y Dolor: ASA, Vía Aérea Difícil, Farmacología Anestésica e Hipertermia Maligna (2026)](https://testsanidad.pages.dev/es-anestesiologia-reanimacion-dolor) |
+| Internacional · Español | [Dermatología Clínica: Lesiones Elementales, Melanoma, Psoriasis, Dermatitis Atópica e Infecciones/Toxicodermias (2026)](https://testsanidad.pages.dev/es-dermatologia-clinica-lesiones) |
+| Internacional · Español | [Oftalmología Clínica y Urgencias: Ojo Rojo, Glaucoma Agudo, Desprendimiento de Retina, Retinopatía Diabética y Uveítis (2026)](https://testsanidad.pages.dev/es-oftalmologia-clinica-urgencias) |
+| Internacional · Español | [Otorrinolaringología Clínica: Vértigo (VPPB/Ménière), Otitis, Hipoacusia (Rinne/Weber), Epistaxis y Cáncer de Laringe (2026)](https://testsanidad.pages.dev/es-otorrinolaringologia-clinica) |
+| Internacional · Español | [Urología Clínica y Urgencias: Litiasis Renal, Torsión Testicular, HBP, Cáncer Urológico e ITU Complicada (2026)](https://testsanidad.pages.dev/es-urologia-clinica-urgencias) |
+| Internacional · Español | [Traumatología y Ortopedia: Fractura de Cadera, Colles/Smith, Síndrome Compartimental, Rodilla y Luxación de Hombro (2026)](https://testsanidad.pages.dev/es-traumatologia-ortopedia-fracturas) |
+| Internacional · Español | [Ginecología y Obstetricia Clínica: Preeclampsia, Hemorragia Posparto, Diabetes Gestacional y Cribado de Cérvix y Mama (2026)](https://testsanidad.pages.dev/es-ginecologia-obstetricia-clinica) |
+| Internacional · Español | [Oncología Médica y Urgencias Oncológicas: Neutropenia Febril, Lisis Tumoral, Compresión Medular, Hipercalcemia e Inmunoterapia (2026)](https://testsanidad.pages.dev/es-oncologia-medica-urgencias) |
 
-### English (`EN`) — 13 bancos
+### English (`EN`) — 49 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -91,6 +110,42 @@
 | United States | [US AACN CCRN Adult Critical Care Practice Test: Hemodynamics, Ventilation, ARDS, Sepsis & ABGs](https://testsanidad.pages.dev/en/us-ccrn-critical-care-nursing) |
 | United States | [US Certified Phlebotomy Technician (CPT / NHA) Practice Test: Order of Draw, Additives & OSHA](https://testsanidad.pages.dev/en/us-phlebotomy-cpt-exam) |
 | United States | [US Certified Clinical Medical Assistant (CCMA / NHA) Practice Test: EKG, Vitals, CLIA & HIPAA](https://testsanidad.pages.dev/en/us-medical-assistant-ccma) |
+| United States | [USMLE Step 2 CK Clinical Knowledge Practice Test: Next-Best-Step Vignettes (2026)](https://testsanidad.pages.dev/en/us-usmle-step2-ck-clinical) |
+| United Kingdom | [UKMLA / PLAB Clinical Scenarios Practice Test: NICE Guidelines & NHS Pathways (2026)](https://testsanidad.pages.dev/en/uk-mla-plab-clinical-scenarios) |
+| Australia | [Australia AMC CAT MCQ Clinical Practice Test: Therapeutic Guidelines & GP/ED Management (2026)](https://testsanidad.pages.dev/en/au-amc-mcq-clinical) |
+| Canada | [Canada MCCQE Part I Practice Test: Clinical Knowledge, Canadian Guidelines & Ethics (2026)](https://testsanidad.pages.dev/en/ca-mccqe-part-1-clinical) |
+| India | [India NEET PG / NExT High-Yield Core Practice Test: Pathology, Pharm, Micro, Clinical & PSM (2026)](https://testsanidad.pages.dev/en/in-neet-pg-medical) |
+| United States | [COMLEX-USA Level 1 Practice Test: OMM, Viscerosomatics & Clinical Sciences (2026)](https://testsanidad.pages.dev/en/us-comlex-level-1-osteopathic) |
+| United States | [US DAT Dental Admission Test Practice: Biology, Chemistry & Quantitative Reasoning (2026)](https://testsanidad.pages.dev/en/us-dat-dental-admission) |
+| United States | [US NAPLEX Pharmacist Licensure Practice Test: Clinical Therapeutics & Calculations (2026)](https://testsanidad.pages.dev/en/us-naplex-pharmacy-clinical) |
+| United States | [AHA ACLS & BLS Practice Test: CPR, Cardiac Arrest Algorithms, Arrhythmias & Acute Stroke](https://testsanidad.pages.dev/en/us-aha-acls-bls-protocols) |
+| United States | [AAPC CPC Certified Professional Coder Practice Test: ICD-10-CM, CPT E/M, Modifiers & HCPCS](https://testsanidad.pages.dev/en/us-medical-coding-cpc-icd10) |
+| United States | [US Registered Dietitian (CDR RD) Practice Test: MNT, Renal, GI, Enteral/Parenteral & Food Safety](https://testsanidad.pages.dev/en/us-registered-dietitian-rd-exam) |
+| United States | [US NREMT Paramedic (NRP) Advanced Practice Test: RSI Airway, 12-Lead STEMI, Trauma & OB/Peds](https://testsanidad.pages.dev/en/us-nremt-paramedic-advanced) |
+| United States | [USMLE Step 3 Practice Test: Clinical Management, Emergency Stabilization & Biostatistics (2026)](https://testsanidad.pages.dev/en/us-usmle-step3-management) |
+| United States | [NCLEX-RN Pharmacology & Safe Medication Administration Practice Test (2026)](https://testsanidad.pages.dev/en/us-nclex-rn-pharmacology-meds) |
+| United States | [US NCCPA PANRE Physician Assistant Recertification Practice Test (2026)](https://testsanidad.pages.dev/en/us-panre-pa-recertification) |
+| United States | [US FSBPT NPTE Physical Therapy Licensure Practice Test (2026)](https://testsanidad.pages.dev/en/us-npte-physical-therapy) |
+| United States | [US NBCOT Occupational Therapy (OTR) Certification Practice Test (2026)](https://testsanidad.pages.dev/en/us-nbcot-occupational-therapy) |
+| United States | [US ARRT Radiography (R) Registry Practice Test: Radiation Protection, Exposure & Positioning (2026)](https://testsanidad.pages.dev/en/us-arrt-radiography-tech) |
+| United States | [US ASCP Medical Laboratory Scientist (MLS) Practice Test (2026)](https://testsanidad.pages.dev/en/us-ascp-mls-lab-science) |
+| United States | [US ARDMS Sonography Principles & Instrumentation (SPI) Practice Test (2026)](https://testsanidad.pages.dev/en/us-ardms-sonography-spi) |
+| United States | [US NBRC Respiratory Therapist (TMC / RRT) Practice Test (2026)](https://testsanidad.pages.dev/en/us-nbrc-respiratory-therapist) |
+| United States | [US ADA INBDE Integrated National Board Dental Examination Practice Test (2026)](https://testsanidad.pages.dev/en/us-inbde-dental-boards) |
+| United Kingdom | [UK NMC CBT Nursing Practice Test: Numeracy (Part A) & Clinical Standards (Part B) (2026)](https://testsanidad.pages.dev/en/uk-nmc-cbt-nursing) |
+| Australia | [Australia AHPRA / NMBA Nursing Clinical & Medication Safety Test: NSQHS Standards (2026)](https://testsanidad.pages.dev/en/au-ahpra-nursing-clinical) |
+| United States | [USMLE Step 1 High-Yield Pathology & Microbiology Practice Test (2026)](https://testsanidad.pages.dev/en/us-usmle-step1-pathology-micro) |
+| United States | [Next Generation NCLEX (NGN) Clinical Judgment & Prioritization Practice Test (2026)](https://testsanidad.pages.dev/en/us-nclex-ngn-clinical-judgment) |
+| United States | [MCAT Psychological, Social & Chemical Foundations Practice Test (2026)](https://testsanidad.pages.dev/en/us-mcat-psych-soc-chem) |
+| United States | [US OAT Optometry Admission Test Practice Exam: Bio, Chem, Optics & QR (2026)](https://testsanidad.pages.dev/en/us-oat-optometry-admission) |
+| United States | [US MPJE Federal Pharmacy Law Practice Test (2026)](https://testsanidad.pages.dev/en/us-mpje-pharmacy-law) |
+| United States | [NAVLE North American Veterinary Licensing Exam Practice Test (2026)](https://testsanidad.pages.dev/en/us-navle-veterinary-licensing) |
+| United States | [VTNE Veterinary Technician National Exam Practice Test (2026)](https://testsanidad.pages.dev/en/us-vtne-veterinary-technician) |
+| United States | [NBEO Optometry Clinical Sciences Practice Test (2026)](https://testsanidad.pages.dev/en/us-nbeo-optometry-clinical) |
+| United States | [APMLE Podiatric Medicine Boards Practice Test (2026)](https://testsanidad.pages.dev/en/us-apmle-podiatry-boards) |
+| United States | [Praxis Speech-Language Pathology & Audiology Practice Test (2026)](https://testsanidad.pages.dev/en/us-praxis-audiology-slp) |
+| United Kingdom | [UK MRCP(UK) Part 1 Practice Test: Internal Medicine & Clinical Pharmacology (2026)](https://testsanidad.pages.dev/en/uk-mrcp-part-1-medicine) |
+| Canada | [Canada MCCQE Part I Practice Test: Medical Ethics, Public Health & Preventive Medicine (2026)](https://testsanidad.pages.dev/en/ca-mccqe-ethics-preventive) |
 
 ---
 

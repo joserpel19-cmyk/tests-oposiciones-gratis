@@ -2,7 +2,7 @@
 
 > Practica gratis exámenes profesionales y de oficios en España y UE: Manipulador de Alimentos (APPCC), PRL Básico, Protección de Datos (RGPD/LOPDGDD) y Primeros Auxilios RCP.
 
-[![Visitar CertiOficios](https://img.shields.io/badge/Abrir-CertiOficios-14532D?style=flat-square)](https://certioficios.pages.dev/) ![URLs](https://img.shields.io/badge/URLs-49-0F766E?style=flat-square) ![Preguntas](https://img.shields.io/badge/Preguntas-745-1D4ED8?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN-374151?style=flat-square)
+[![Visitar CertiOficios](https://img.shields.io/badge/Abrir-CertiOficios-14532D?style=flat-square)](https://certioficios.pages.dev/) ![URLs](https://img.shields.io/badge/URLs-104-0F766E?style=flat-square) ![Preguntas](https://img.shields.io/badge/Preguntas-1570-1D4ED8?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN-374151?style=flat-square)
 
 ⬅️ [Volver al directorio principal](../README.md) · [Web oficial](https://certioficios.pages.dev/) · [Sitemap XML](https://certioficios.pages.dev/sitemap.xml) · [llms.txt](https://certioficios.pages.dev/llms.txt) · [Feed RSS](https://certioficios.pages.dev/feed.xml)
 
@@ -11,9 +11,9 @@
 - **ES** (Español): [CertiOficios (ES)](https://certioficios.pages.dev/)
 - **EN** (English): [WorkCertTest (EN)](https://certioficios.pages.dev/en)
 
-## Bancos de práctica (47)
+## Bancos de práctica (102)
 
-### Español (`ES`) — 26 bancos
+### Español (`ES`) — 34 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -43,8 +43,16 @@
 | España · Industria | [Test Instalador de Gas Categoría B/C — RD 919/2006 (RIGLO) y UNE 60670 (2026)](https://certioficios.pages.dev/es-instalador-gas-riglo) |
 | España · Medio Ambiente | [Test ISO 14001:2015 — Gestión Ambiental, Ciclo de Vida y Cumplimiento Legal (2026)](https://certioficios.pages.dev/es-iso-14001-gestion-ambiental) |
 | España · Náutica | [Test PNB — Patrón de Navegación Básica (RD 875/2014, RIPA y Balizamiento IALA — 2026)](https://certioficios.pages.dev/es-patron-navegacion-basica-pnb) |
+| Internacional · Seguridad y Salud | [Test ISO 45001:2018 — Gestión de Seguridad y Salud en el Trabajo (SST) (2026)](https://certioficios.pages.dev/es-iso-45001-seguridad-salud-trabajo) |
+| UE y España · Ciberseguridad | [Test Ciberseguridad Corporativa: ENS (RD 311/2022) y Directiva NIS2 (UE 2022/2555) (2026)](https://certioficios.pages.dev/es-esquema-nacional-seguridad-nis2) |
+| España · Global (ES) | [Test PRL en Oficinas, Ergonomía y Teletrabajo (RD 488/1997 PVD — 2026)](https://certioficios.pages.dev/es-prevencion-riesgos-oficina-ergonomia) |
+| España · Global (ES) | [Test Protección Contra Incendios y Extintores (RIPCI RD 513/2017 — 2026)](https://certioficios.pages.dev/es-proteccion-contra-incendios-extintores) |
+| España · Global (ES) | [Test Sistema APPCC (HACCP) e ISO 22000 Seguridad Alimentaria (2026)](https://certioficios.pages.dev/es-appcc-seguridad-alimentaria-iso22000) |
+| Global · Industria | [Test Operador de Puente Grúa y Polipastos (RD 1215/1997 y UNE 58144 — 2026)](https://certioficios.pages.dev/es-operador-puente-grua-seguridad) |
+| España · Industria | [Test Frigorista e Instalaciones Frigoríficas (RSIF RD 552/2019 — 2026)](https://certioficios.pages.dev/es-frigorista-instalaciones-frigorificas-rsif) |
+| Global · Automoción | [Test Mecánica del Automóvil y Vehículo Eléctrico (Alta Tensión y OBD-II — 2026)](https://certioficios.pages.dev/es-mecanica-automovil-vehiculo-electrico) |
 
-### English (`EN`) — 21 bancos
+### English (`EN`) — 68 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -69,6 +77,53 @@
 | Global · Linux | [CompTIA Linux+ Practice Test (XK0-005 — 2026)](https://certioficios.pages.dev/en/comptia-linux-plus) |
 | Global · Cloud Native | [Kubernetes CKA Fundamentals Practice Test (2026)](https://certioficios.pages.dev/en/kubernetes-cka-fundamentals) |
 | Global · DevOps | [HashiCorp Terraform Associate (003) Practice Test (2026)](https://certioficios.pages.dev/en/terraform-associate-iac) |
+| Global · Cyber | [ISC2 CISSP Practice Test — 8 Security Domains (2026)](https://certioficios.pages.dev/en/isc2-cissp-security-domains) |
+| Global · Audit | [ISACA CISA Practice Test — IT Audit & Assurance (2026)](https://certioficios.pages.dev/en/isaca-cisa-it-audit) |
+| Global · Management | [ISACA CISM Practice Test — Security Management (2026)](https://certioficios.pages.dev/en/isaca-cism-security-management) |
+| Global · SOC | [CompTIA CySA+ Practice Test (CS0-003 — 2026)](https://certioficios.pages.dev/en/comptia-cysa-plus-soc) |
+| Global · Cloud | [CompTIA Cloud+ Practice Test (CV0-004 — 2026)](https://certioficios.pages.dev/en/comptia-cloud-plus-cv0-004) |
+| Global · Azure | [Microsoft Azure Administrator Practice Test (AZ-104 — 2026)](https://certioficios.pages.dev/en/azure-az104-administrator) |
+| Global · AWS | [AWS Certified Developer – Associate Practice Test (DVA-C02 — 2026)](https://certioficios.pages.dev/en/aws-developer-associate-dva) |
+| Global · CRM | [Salesforce Certified Administrator Practice Test (ADM-201 — 2026)](https://certioficios.pages.dev/en/salesforce-administrator-adm201) |
+| Global · Agile & Scrum | [Professional Scrum Master I (PSM I) Practice Test (2026)](https://certioficios.pages.dev/en/scrum-master-psm-1) |
+| Global · Project Management | [PRINCE2 7th Edition Foundation Practice Test (2026)](https://certioficios.pages.dev/en/prince2-foundation-project) |
+| Global · PMI Project Management | [PMI CAPM Certified Associate in Project Management Practice Test (2026)](https://certioficios.pages.dev/en/pmi-capm-project-management) |
+| Global · Green Building | [USGBC LEED Green Associate Practice Test (2026)](https://certioficios.pages.dev/en/leed-green-associate-sustainability) |
+| United States · OSHA 29 CFR 1910 | [US OSHA 10-Hour General Industry Practice Test (2026)](https://certioficios.pages.dev/en/us-osha-10-general-industry) |
+| Global · Azure | [Microsoft Azure Solutions Architect Expert Practice Test (AZ-305 — 2026)](https://certioficios.pages.dev/en/azure-az305-solutions-architect) |
+| Global · Azure | [Microsoft Azure Security Engineer Associate Practice Test (AZ-500 — 2026)](https://certioficios.pages.dev/en/azure-az500-security-engineer) |
+| Global · AWS | [AWS Certified SysOps / CloudOps Administrator Practice Test (SOA — 2026)](https://certioficios.pages.dev/en/aws-sysops-administrator-soa) |
+| Global · GCP | [Google Cloud Associate Cloud Engineer Practice Test (ACE — 2026)](https://certioficios.pages.dev/en/gcp-associate-cloud-engineer) |
+| Global · GCP | [Google Cloud Professional Data Engineer Practice Test (PDE — 2026)](https://certioficios.pages.dev/en/gcp-professional-data-engineer) |
+| Global · CNCF | [CNCF Certified Kubernetes Application Developer Practice Test (CKAD — 2026)](https://certioficios.pages.dev/en/kubernetes-ckad-app-developer) |
+| Global · CNCF | [CNCF Certified Kubernetes Security Specialist Practice Test (CKS — 2026)](https://certioficios.pages.dev/en/kubernetes-cks-security-specialist) |
+| Global · Red Hat | [Red Hat RHCSA (EX200) Linux System Administration Practice Test (2026)](https://certioficios.pages.dev/en/redhat-rhcsa-linux-admin) |
+| Global · Cisco | [Cisco CCNP Enterprise ENCOR Practice Test (350-401 — 2026)](https://certioficios.pages.dev/en/cisco-ccnp-encor-enterprise) |
+| Global · EC-Council | [Certified Ethical Hacker Practice Test (CEH v13 — 2026)](https://certioficios.pages.dev/en/ec-council-ceh-ethical-hacker) |
+| Global · Offensive Security | [Penetration Testing & Offensive Security (OSCP Concepts) Practice Test (2026)](https://certioficios.pages.dev/en/oscp-penetration-testing-concepts) |
+| Global · CNCF Cloud Native | [CNCF KCNA (Kubernetes and Cloud Native Associate) Practice Test (2026)](https://certioficios.pages.dev/en/cncf-kcna-cloud-native) |
+| Global · The Open Group | [TOGAF Standard 10th Edition Enterprise Architecture Practice Test (2026)](https://certioficios.pages.dev/en/togaf-enterprise-architecture) |
+| Global · IIBA BABOK v3 | [IIBA CBAP / BABOK v3 Business Analysis Practice Test (2026)](https://certioficios.pages.dev/en/iiba-cbap-business-analysis) |
+| Global · Scaled Agile | [SAFe 6.0 Scaled Agile Framework Practice Test (2026)](https://certioficios.pages.dev/en/safe-6-agile-practitioner) |
+| United Kingdom · FSA | [UK Level 2 Food Hygiene & Safety (FSA) Practice Test (2026)](https://certioficios.pages.dev/en/uk-level-2-food-hygiene) |
+| United States · OSHA 1910.178 | [US OSHA Powered Industrial Truck / Forklift Operator (29 CFR 1910.178) Practice Test (2026)](https://certioficios.pages.dev/en/us-osha-forklift-operator) |
+| Global · AWS | [AWS Certified Machine Learning Engineer – Associate Practice Test (MLA-C01 — 2026)](https://certioficios.pages.dev/en/aws-ml-engineer-associate-mla) |
+| Global · AWS | [AWS Certified Security – Specialty Practice Test (SCS-C02 — 2026)](https://certioficios.pages.dev/en/aws-security-specialty-scs) |
+| Global · Microsoft Azure | [Microsoft Azure Developer Associate Practice Test (AZ-204 — 2026)](https://certioficios.pages.dev/en/azure-az204-developer) |
+| Global · Microsoft Azure | [Microsoft Azure DevOps Engineer Expert Practice Test (AZ-400 — 2026)](https://certioficios.pages.dev/en/azure-az400-devops-engineer) |
+| Global · Google Cloud | [Google Cloud Professional Cloud Security Engineer Practice Test (2026)](https://certioficios.pages.dev/en/gcp-professional-cloud-security) |
+| Global · Google Cloud | [Google Cloud Professional Cloud Network Engineer Practice Test (2026)](https://certioficios.pages.dev/en/gcp-professional-cloud-network) |
+| Global · Splunk | [Splunk Core Certified Power User Practice Test (SPLK-1002 — 2026)](https://certioficios.pages.dev/en/splunk-core-certified-power-user) |
+| Global · Snowflake | [Snowflake SnowPro Core Certification Practice Test (COF-C02 — 2026)](https://certioficios.pages.dev/en/snowflake-snowpro-core) |
+| Global · dbt Labs | [dbt Analytics Engineering Certification Practice Test (2026)](https://certioficios.pages.dev/en/dbt-analytics-engineering) |
+| Global · Databricks | [Databricks Certified Data Engineer Associate Practice Test (2026)](https://certioficios.pages.dev/en/databricks-data-engineer-associate) |
+| United States · HR | [HRCI PHR & SPHR Practice Test (Human Resources Certification — 2026)](https://certioficios.pages.dev/en/hrci-phr-sphr-hr) |
+| Global · HR | [SHRM-CP & SHRM-SCP Practice Test (SHRM BASK Competencies — 2026)](https://certioficios.pages.dev/en/shrm-cp-scp-hr) |
+| Global · Supply Chain | [ASCM / APICS CSCP Practice Test (Certified Supply Chain Professional — 2026)](https://certioficios.pages.dev/en/ascm-cscp-supply-chain) |
+| Global · Operations | [ASCM / APICS CPIM Practice Test (Planning & Inventory Management — 2026)](https://certioficios.pages.dev/en/ascm-cpim-operations) |
+| Global · Marketing | [Google Ads Search Certification Practice Test (Digital Marketing — 2026)](https://certioficios.pages.dev/en/google-ads-search-marketing) |
+| Global · Marketing | [Meta Digital Marketing Associate Practice Test (100-101 — 2026)](https://certioficios.pages.dev/en/meta-digital-marketing-associate) |
+| Global · Marketing & CRM | [HubSpot Inbound Marketing & RevOps Practice Test (CRM — 2026)](https://certioficios.pages.dev/en/hubspot-inbound-marketing-crm) |
 
 ---
 
