@@ -2,7 +2,7 @@
 
 > Practica gratis los 150 simulacros oficiales DGT (Coche B, Moto A1/A2, Camión C, Autobús D, Ciclomotor AM), catálogo visual de señales SVG y tests de conducir de 10 países.
 
-[![Visitar TestConducir](https://img.shields.io/badge/Abrir-TestConducir-164E63?style=flat-square)](https://testconducir.pages.dev/) ![URLs](https://img.shields.io/badge/URLs-67-0F766E?style=flat-square) ![Preguntas](https://img.shields.io/badge/Preguntas-1225-1D4ED8?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN%20%C2%B7%20PT%20%C2%B7%20FR-374151?style=flat-square)
+[![Visitar TestConducir](https://img.shields.io/badge/Abrir-TestConducir-164E63?style=flat-square)](https://testconducir.pages.dev/) ![URLs](https://img.shields.io/badge/URLs-84-0F766E?style=flat-square) ![Preguntas](https://img.shields.io/badge/Preguntas-1480-1D4ED8?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN%20%C2%B7%20PT%20%C2%B7%20FR-374151?style=flat-square)
 
 ⬅️ [Volver al directorio principal](../README.md) · [Web oficial](https://testconducir.pages.dev/) · [Sitemap XML](https://testconducir.pages.dev/sitemap.xml) · [llms.txt](https://testconducir.pages.dev/llms.txt) · [Feed RSS](https://testconducir.pages.dev/feed.xml)
 
@@ -31,9 +31,9 @@
 - [Simulacros DGT Autobús (Permiso D)](https://testconducir.pages.dev/dgt-autobus-permiso-d)
 - [Simulacros DGT Ciclomotor (Permiso AM)](https://testconducir.pages.dev/dgt-ciclomotor-permiso-am)
 
-## Bancos de práctica (53)
+## Bancos de práctica (70)
 
-### Español (`ES`) — 28 bancos
+### Español (`ES`) — 35 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -64,9 +64,16 @@
 | EE. UU. · Texas | [Examen de Manejo DPS Texas en Español (Manual del Conductor — 2026)](https://testconducir.pages.dev/us-dmv-texas-espanol) |
 | Estados Unidos | [Examen de Manejo Texas DPS en Español (Clase C)](https://testconducir.pages.dev/us-dmv-texas) |
 | España | [Test DGT Vehículos Prioritarios (V-1 Azul), Pasillo de Emergencia y Auxilio 2026](https://testconducir.pages.dev/es-dgt-vehiculos-prioritarios-emergencias) |
+| España | [Test DGT Permiso A2 Motocicletas: Teoría Específica y Conducción Segura](https://testconducir.pages.dev/es-dgt-permiso-a2-moto-teoria) |
 | Estados Unidos | [Test de Estudio Florida DHSMV (Clase E, guía en español)](https://testconducir.pages.dev/us-dmv-florida) |
+| España | [Test DGT Primeros Auxilios y Protocolo PAS (2026): Baliza V-16 Conectada y 112](https://testconducir.pages.dev/es-dgt-primeros-auxilios-pas) |
+| España | [Test DGT Conducción Eficiente, Etiquetas Ambientales y ZBE (2026)](https://testconducir.pages.dev/es-dgt-conduccion-eficiente-medioambiente) |
+| España | [Test DGT Autovías, Autopistas y Túneles: Velocidades, Carriles y Emergencias](https://testconducir.pages.dev/es-dgt-autovias-autopistas-tuneles) |
+| España | [Test DGT Ciclistas, Peatones y Usuarios Vulnerables: Adelantamiento y Prioridad](https://testconducir.pages.dev/es-dgt-ciclistas-peatones-vulnerables) |
+| España | [Test DGT Permiso C Camión: Tacógrafo Digital, Tiempos de Conducción y Estiba (2026)](https://testconducir.pages.dev/es-dgt-permiso-c-camion-tacografo) |
+| España | [Test DGT Permiso D Autobús: Transporte de Viajeros y Transporte Escolar (2026)](https://testconducir.pages.dev/es-dgt-permiso-d-autobus-viajeros) |
 
-### English (`EN`) — 16 bancos
+### English (`EN`) — 23 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -86,8 +93,15 @@
 | USA · N. Carolina | [North Carolina NCDMV Written Practice Test (Driver's Handbook 2026)](https://testconducir.pages.dev/en/us-north-carolina-dmv) |
 | USA · Virginia | [Virginia DMV Knowledge Practice Test: Road Signs & General Rules (2026)](https://testconducir.pages.dev/en/us-virginia-dmv) |
 | USA · Michigan | [Michigan SOS Driver's Permit Practice Test (What Every Driver Must Know — 2026)](https://testconducir.pages.dev/en/us-michigan-sos) |
+| USA · Arizona | [Arizona MVD Written Practice Test (Driver License Manual — 2026)](https://testconducir.pages.dev/en/us-arizona-mvd) |
+| USA · Washington | [Washington State DOL Knowledge Practice Test (Driver Guide — 2026)](https://testconducir.pages.dev/en/us-washington-dol) |
+| USA · New Jersey | [New Jersey MVC Knowledge Practice Test (NJ Driver Manual — 2026)](https://testconducir.pages.dev/en/us-new-jersey-mvc) |
+| USA · Massachusetts | [Massachusetts RMV Class D Permit Practice Test (Driver's Manual — 2026)](https://testconducir.pages.dev/en/us-massachusetts-rmv) |
+| USA · Colorado | [Colorado DMV Written Permit Practice Test (Driver Handbook — 2026)](https://testconducir.pages.dev/en/us-colorado-dmv) |
+| Ireland | [Ireland RSA Driver Theory Practice Test (Rules of the Road — 2026)](https://testconducir.pages.dev/en/ie-ndls-driver-theory) |
+| New Zealand | [New Zealand Road Code Practice Test (Class 1 Learner Licence — 2026)](https://testconducir.pages.dev/en/nz-road-code-learner) |
 
-### Português (`PT`) — 6 bancos
+### Português (`PT`) — 8 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -97,14 +111,17 @@
 | Brasil | [Simulado DETRAN Brasil: Legislação de Trânsito, CTB e Pontos na CNH (2026)](https://testconducir.pages.dev/pt/br-detran-legislacao-ctb) |
 | Portugal | [Exame #2 Código da Estrada Portugal (IMT Cat. B: Rotundas, Pontos e Álcool — 2026)](https://testconducir.pages.dev/pt/pt-imt-codigo-estrada-simulacro-2) |
 | Brasil | [Simulado DETRAN Brasil: Placas de Trânsito, Sinalização Viária e Gestos (2026)](https://testconducir.pages.dev/pt/br-detran-placas-sinalizacao) |
+| Brasil | [Simulado DETRAN Brasil: Primeiros Socorros, Meio Ambiente e Mecânica Básica (2026)](https://testconducir.pages.dev/pt/br-detran-primeiros-socorros-mecanica) |
+| Brasil | [Simulado DETRAN Brasil: Moto Categoria A, Capacete, Farol e Direção Segura (2026)](https://testconducir.pages.dev/pt/br-detran-moto-categoria-a) |
 
-### Français (`FR`) — 3 bancos
+### Français (`FR`) — 4 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
 | France | [Test Code de la Route 2026 — Examen ETG (Permis B)](https://testconducir.pages.dev/fr/fr-code-de-la-route) |
 | Canada · Québec | [Examen Théorique SAAQ Québec Classe 5 — Code de la Sécurité Routière (2026)](https://testconducir.pages.dev/fr/ca-saaq-quebec-conduite) |
 | France | [Code de la Route France 2026 : Priorités, Alcoolémie, Vitesses et Permis à Points](https://testconducir.pages.dev/fr/fr-code-route-priorites-alcool) |
+| France | [Code de la Route France 2026 : Autoroutes, Éco-conduite, Crit'Air et Premiers Secours](https://testconducir.pages.dev/fr/fr-code-route-autoroute-ecoconduite) |
 
 ---
 

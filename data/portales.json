@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T20:38:45Z",
+  "generated_at": "2026-12-26T14:42:04Z",
   "repository": "https://github.com/joserpel19-cmyk/tests-oposiciones-gratis",
   "totals": {
     "portals": 6,
-    "urls": 221,
-    "questions": 4239,
-    "practice_banks": 188,
+    "urls": 321,
+    "questions": 5739,
+    "practice_banks": 288,
     "guides_and_tools": 8,
     "featured_items": 11,
     "language_hubs": 14,
@@ -16,10 +16,10 @@
       "FR"
     ],
     "practice_banks_by_language": {
-      "ES": 129,
-      "EN": 50,
-      "PT": 6,
-      "FR": 3
+      "ES": 186,
+      "EN": 90,
+      "PT": 8,
+      "FR": 4
     }
   },
   "portals": [
@@ -44,8 +44,8 @@
       "llms_url": "https://testconducir.pages.dev/llms.txt",
       "feed_url": "https://testconducir.pages.dev/feed.xml",
       "robots_url": "https://testconducir.pages.dev/robots.txt",
-      "urls_count": 67,
-      "questions_count": 1225,
+      "urls_count": 84,
+      "questions_count": 1480,
       "language_hubs": [
         {
           "label": "TestConducir (ES)",
@@ -297,9 +297,51 @@
         },
         {
           "lang": "ES",
+          "ambito": "España",
+          "title": "Test DGT Permiso A2 Motocicletas: Teoría Específica y Conducción Segura",
+          "url": "https://testconducir.pages.dev/es-dgt-permiso-a2-moto-teoria"
+        },
+        {
+          "lang": "ES",
           "ambito": "Estados Unidos",
           "title": "Test de Estudio Florida DHSMV (Clase E, guía en español)",
           "url": "https://testconducir.pages.dev/us-dmv-florida"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España",
+          "title": "Test DGT Primeros Auxilios y Protocolo PAS (2026): Baliza V-16 Conectada y 112",
+          "url": "https://testconducir.pages.dev/es-dgt-primeros-auxilios-pas"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España",
+          "title": "Test DGT Conducción Eficiente, Etiquetas Ambientales y ZBE (2026)",
+          "url": "https://testconducir.pages.dev/es-dgt-conduccion-eficiente-medioambiente"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España",
+          "title": "Test DGT Autovías, Autopistas y Túneles: Velocidades, Carriles y Emergencias",
+          "url": "https://testconducir.pages.dev/es-dgt-autovias-autopistas-tuneles"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España",
+          "title": "Test DGT Ciclistas, Peatones y Usuarios Vulnerables: Adelantamiento y Prioridad",
+          "url": "https://testconducir.pages.dev/es-dgt-ciclistas-peatones-vulnerables"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España",
+          "title": "Test DGT Permiso C Camión: Tacógrafo Digital, Tiempos de Conducción y Estiba (2026)",
+          "url": "https://testconducir.pages.dev/es-dgt-permiso-c-camion-tacografo"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España",
+          "title": "Test DGT Permiso D Autobús: Transporte de Viajeros y Transporte Escolar (2026)",
+          "url": "https://testconducir.pages.dev/es-dgt-permiso-d-autobus-viajeros"
         },
         {
           "lang": "EN",
@@ -398,6 +440,48 @@
           "url": "https://testconducir.pages.dev/en/us-michigan-sos"
         },
         {
+          "lang": "EN",
+          "ambito": "USA · Arizona",
+          "title": "Arizona MVD Written Practice Test (Driver License Manual — 2026)",
+          "url": "https://testconducir.pages.dev/en/us-arizona-mvd"
+        },
+        {
+          "lang": "EN",
+          "ambito": "USA · Washington",
+          "title": "Washington State DOL Knowledge Practice Test (Driver Guide — 2026)",
+          "url": "https://testconducir.pages.dev/en/us-washington-dol"
+        },
+        {
+          "lang": "EN",
+          "ambito": "USA · New Jersey",
+          "title": "New Jersey MVC Knowledge Practice Test (NJ Driver Manual — 2026)",
+          "url": "https://testconducir.pages.dev/en/us-new-jersey-mvc"
+        },
+        {
+          "lang": "EN",
+          "ambito": "USA · Massachusetts",
+          "title": "Massachusetts RMV Class D Permit Practice Test (Driver's Manual — 2026)",
+          "url": "https://testconducir.pages.dev/en/us-massachusetts-rmv"
+        },
+        {
+          "lang": "EN",
+          "ambito": "USA · Colorado",
+          "title": "Colorado DMV Written Permit Practice Test (Driver Handbook — 2026)",
+          "url": "https://testconducir.pages.dev/en/us-colorado-dmv"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Ireland",
+          "title": "Ireland RSA Driver Theory Practice Test (Rules of the Road — 2026)",
+          "url": "https://testconducir.pages.dev/en/ie-ndls-driver-theory"
+        },
+        {
+          "lang": "EN",
+          "ambito": "New Zealand",
+          "title": "New Zealand Road Code Practice Test (Class 1 Learner Licence — 2026)",
+          "url": "https://testconducir.pages.dev/en/nz-road-code-learner"
+        },
+        {
           "lang": "PT",
           "ambito": "Brasil",
           "title": "Simulado DETRAN 2026 — Primeira Habilitação (CTB)",
@@ -434,6 +518,18 @@
           "url": "https://testconducir.pages.dev/pt/br-detran-placas-sinalizacao"
         },
         {
+          "lang": "PT",
+          "ambito": "Brasil",
+          "title": "Simulado DETRAN Brasil: Primeiros Socorros, Meio Ambiente e Mecânica Básica (2026)",
+          "url": "https://testconducir.pages.dev/pt/br-detran-primeiros-socorros-mecanica"
+        },
+        {
+          "lang": "PT",
+          "ambito": "Brasil",
+          "title": "Simulado DETRAN Brasil: Moto Categoria A, Capacete, Farol e Direção Segura (2026)",
+          "url": "https://testconducir.pages.dev/pt/br-detran-moto-categoria-a"
+        },
+        {
           "lang": "FR",
           "ambito": "France",
           "title": "Test Code de la Route 2026 — Examen ETG (Permis B)",
@@ -450,6 +546,12 @@
           "ambito": "France",
           "title": "Code de la Route France 2026 : Priorités, Alcoolémie, Vitesses et Permis à Points",
           "url": "https://testconducir.pages.dev/fr/fr-code-route-priorites-alcool"
+        },
+        {
+          "lang": "FR",
+          "ambito": "France",
+          "title": "Code de la Route France 2026 : Autoroutes, Éco-conduite, Crit'Air et Premiers Secours",
+          "url": "https://testconducir.pages.dev/fr/fr-code-route-autoroute-ecoconduite"
         }
       ]
     },
@@ -472,8 +574,8 @@
       "llms_url": "https://leyesytest.pages.dev/llms.txt",
       "feed_url": "https://leyesytest.pages.dev/feed.xml",
       "robots_url": "https://leyesytest.pages.dev/robots.txt",
-      "urls_count": 44,
-      "questions_count": 620,
+      "urls_count": 61,
+      "questions_count": 875,
       "language_hubs": [
         {
           "label": "LeyesYTest (ES)",
@@ -701,6 +803,72 @@
           "url": "https://leyesytest.pages.dev/es-derecho-penal-codigo-penal"
         },
         {
+          "lang": "ES",
+          "ambito": "España · AGE",
+          "title": "Oposiciones Cuerpo General Administrativo del Estado (C1): CE, Ley 39/2015, Ley 40/2015, TREBEP y Presupuestos",
+          "url": "https://leyesytest.pages.dev/es-oposiciones-administrativo-age-c1"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Justicia",
+          "title": "Oposiciones Gestión Procesal y Administrativa (A2): LOPJ, LEC, LECrim, Registro Civil y Oficina Judicial",
+          "url": "https://leyesytest.pages.dev/es-oposiciones-gestion-procesal-justicia"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · AEAT",
+          "title": "Oposiciones Técnico de Hacienda (A2): LGT 58/2003, IRPF, IVA, Impuesto sobre Sociedades y PGC",
+          "url": "https://leyesytest.pages.dev/es-oposiciones-tecnico-hacienda-a2"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · AGE",
+          "title": "Ingeniería Naval y Oceánica del Estado (A1/A2): SOLAS, MARPOL, Estabilidad, Arquitectura Naval y LNM",
+          "url": "https://leyesytest.pages.dev/es-ingenieria-navales-oceanicos-age"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · ITSS",
+          "title": "Oposiciones Subinspectores Laborales (Empleo y Seguridad Social): Ley 23/2015 ITSS, LISOS, ET y Actas",
+          "url": "https://leyesytest.pages.dev/es-subinspector-trabajo-seguridad-social"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Medio Ambiente",
+          "title": "Oposiciones Agentes Medioambientales y Forestales: Ley de Montes, Patrimonio Natural, Incendios, Caza y Pesca",
+          "url": "https://leyesytest.pages.dev/es-oposiciones-agente-medioambiental-forestal"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Entidades Locales",
+          "title": "Oposiciones Ayuntamientos: Ley 7/1985 (LBRL), Órganos Municipales, Competencias y Bienes Locales",
+          "url": "https://leyesytest.pages.dev/es-ley-bases-regimen-local-7-1985"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Unión Europea",
+          "title": "Derecho de la Unión Europea e Instituciones: TUE, TFUE, Parlamento, Comisión, Consejo, TJUE y Fuentes",
+          "url": "https://leyesytest.pages.dev/es-derecho-union-europea-instituciones"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Derecho Laboral",
+          "title": "Estatuto de los Trabajadores (RDLeg 2/2015): Contratos, Periodo de Prueba, Jornada, Vacaciones, Despido y Representación",
+          "url": "https://leyesytest.pages.dev/es-estatuto-trabajadores-derecho-laboral"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España",
+          "title": "Test Ley de Enjuiciamiento Civil (Ley 1/2000): Juicio Ordinario, Verbal, Recursos y Ejecución",
+          "url": "https://leyesytest.pages.dev/es-ley-enjuiciamiento-civil-lec"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España",
+          "title": "Test Ley de Enjuiciamiento Criminal (LECrim): Detención, Prisión Provisional, Sumario, Abreviado y Habeas Corpus",
+          "url": "https://leyesytest.pages.dev/es-ley-enjuiciamiento-criminal-lecrim"
+        },
+        {
           "lang": "EN",
           "ambito": "United States",
           "title": "US Citizenship Civics Practice Test (USCIS 2026 Format)",
@@ -741,6 +909,42 @@
           "ambito": "Australia",
           "title": "Australian Citizenship Practice Test (Our Common Bond Official Resource — 2026)",
           "url": "https://leyesytest.pages.dev/en/au-citizenship-common-bond"
+        },
+        {
+          "lang": "EN",
+          "ambito": "United States",
+          "title": "US Notary Public Practice Test: Acknowledgments, Jurats, Journal & Identity Rules (2026)",
+          "url": "https://leyesytest.pages.dev/en/us-notary-public-exam"
+        },
+        {
+          "lang": "EN",
+          "ambito": "United States",
+          "title": "US Bar Exam MBE Practice Test: Contracts (Common Law & UCC Art. 2) & Torts (2026)",
+          "url": "https://leyesytest.pages.dev/en/us-mbe-contracts-torts"
+        },
+        {
+          "lang": "EN",
+          "ambito": "United States",
+          "title": "FINRA Series 7 Practice Test: Securities, Munis, Options, Margin & Suitability (2026)",
+          "url": "https://leyesytest.pages.dev/en/us-series-7-securities"
+        },
+        {
+          "lang": "EN",
+          "ambito": "United States",
+          "title": "US CPA REG Practice Test: Federal Taxation, Property, Circular 230 Ethics & Business Law (2026)",
+          "url": "https://leyesytest.pages.dev/en/us-cpa-reg-ethics-tax"
+        },
+        {
+          "lang": "EN",
+          "ambito": "United States",
+          "title": "US Life & Health Insurance Producer License Practice Test: Policies, Annuities & Regulations (2026)",
+          "url": "https://leyesytest.pages.dev/en/us-insurance-producer-license"
+        },
+        {
+          "lang": "EN",
+          "ambito": "New Zealand",
+          "title": "New Zealand Citizenship & Civics Practice Test: Te Tiriti, Parliament, MMP & Bill of Rights (2026)",
+          "url": "https://leyesytest.pages.dev/en/nz-citizenship-knowledge"
         }
       ]
     },
@@ -763,8 +967,8 @@
       "llms_url": "https://certioficios.pages.dev/llms.txt",
       "feed_url": "https://certioficios.pages.dev/feed.xml",
       "robots_url": "https://certioficios.pages.dev/robots.txt",
-      "urls_count": 32,
-      "questions_count": 490,
+      "urls_count": 49,
+      "questions_count": 745,
       "language_hubs": [
         {
           "label": "CertiOficios (ES)",
@@ -878,9 +1082,63 @@
         },
         {
           "lang": "ES",
+          "ambito": "España · Salvamento",
+          "title": "Test Socorrista Acuático — Salvamento, SVB/RCP, DEA y RD 742/2013 (2026)",
+          "url": "https://certioficios.pages.dev/es-socorrista-acuatico-salvamento"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Tiempo Libre",
+          "title": "Test Monitor de Ocio y Tiempo Libre — Dinámicas, Seguridad y LOPIVI (2026)",
+          "url": "https://certioficios.pages.dev/es-monitor-ocio-tiempo-libre"
+        },
+        {
+          "lang": "ES",
           "ambito": "España",
           "title": "Prevención de Riesgos Laborales (PRL): Ley 31/1995 y señalización",
           "url": "https://certioficios.pages.dev/es-prl-basico"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Industria",
+          "title": "Test Carné Instalador RITE — Calefacción y Climatización (RD 1027/2007 y RD 178/2021 — 2026)",
+          "url": "https://certioficios.pages.dev/es-instalador-rite-calefaccion-climatizacion"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Calidad ISO",
+          "title": "Test ISO 9001:2015 — Sistemas de Gestión de la Calidad y Auditoría Interna (2026)",
+          "url": "https://certioficios.pages.dev/es-iso-9001-gestion-calidad"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Industria",
+          "title": "Test Operador de Grúa Torre — ITC MIE-AEM-2 y Seguridad en Obra (2026)",
+          "url": "https://certioficios.pages.dev/es-operador-grua-torre"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Metalurgia",
+          "title": "Test Soldadura TIG, MIG/MAG y Electrodo — Prevención, EPIs y UNE-EN ISO 9606 (2026)",
+          "url": "https://certioficios.pages.dev/es-soldadura-prevencion-normativa"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Industria",
+          "title": "Test Instalador de Gas Categoría B/C — RD 919/2006 (RIGLO) y UNE 60670 (2026)",
+          "url": "https://certioficios.pages.dev/es-instalador-gas-riglo"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Medio Ambiente",
+          "title": "Test ISO 14001:2015 — Gestión Ambiental, Ciclo de Vida y Cumplimiento Legal (2026)",
+          "url": "https://certioficios.pages.dev/es-iso-14001-gestion-ambiental"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · Náutica",
+          "title": "Test PNB — Patrón de Navegación Básica (RD 875/2014, RIPA y Balizamiento IALA — 2026)",
+          "url": "https://certioficios.pages.dev/es-patron-navegacion-basica-pnb"
         },
         {
           "lang": "EN",
@@ -959,6 +1217,54 @@
           "ambito": "Global · Cyber",
           "title": "ISC2 Certified in Cybersecurity (CC) Practice Test: Security Principles, IR & Networks (2026)",
           "url": "https://certioficios.pages.dev/en/us-isc2-cc-cybersecurity"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Global · Cloud",
+          "title": "AWS Certified Solutions Architect – Associate Practice Test (SAA-C03 — 2026)",
+          "url": "https://certioficios.pages.dev/en/aws-solutions-architect-associate"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Global · Networking",
+          "title": "Cisco CCNA 200-301 Networking Practice Test (2026)",
+          "url": "https://certioficios.pages.dev/en/cisco-ccna-networking"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Global · ITSM",
+          "title": "ITIL 4 Foundation Practice Test (2026)",
+          "url": "https://certioficios.pages.dev/en/itil-4-foundation"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Global · Quality",
+          "title": "Lean Six Sigma Green Belt Practice Test (2026)",
+          "url": "https://certioficios.pages.dev/en/six-sigma-green-belt"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Global · InfoSec",
+          "title": "ISO/IEC 27001:2022 Foundation Practice Test (2026)",
+          "url": "https://certioficios.pages.dev/en/iso-27001-foundation"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Global · Linux",
+          "title": "CompTIA Linux+ Practice Test (XK0-005 — 2026)",
+          "url": "https://certioficios.pages.dev/en/comptia-linux-plus"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Global · Cloud Native",
+          "title": "Kubernetes CKA Fundamentals Practice Test (2026)",
+          "url": "https://certioficios.pages.dev/en/kubernetes-cka-fundamentals"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Global · DevOps",
+          "title": "HashiCorp Terraform Associate (003) Practice Test (2026)",
+          "url": "https://certioficios.pages.dev/en/terraform-associate-iac"
         }
       ]
     },
@@ -981,8 +1287,8 @@
       "llms_url": "https://testsanidad.pages.dev/llms.txt",
       "feed_url": "https://testsanidad.pages.dev/feed.xml",
       "robots_url": "https://testsanidad.pages.dev/robots.txt",
-      "urls_count": 51,
-      "questions_count": 1444,
+      "urls_count": 68,
+      "questions_count": 1699,
       "language_hubs": [
         {
           "label": "TestSanidad (ES)",
@@ -1257,6 +1563,66 @@
           "url": "https://testsanidad.pages.dev/es-tecnico-emergencias-sanitarias-tes"
         },
         {
+          "lang": "ES",
+          "ambito": "España · SNS",
+          "title": "Oposiciones Higienista Bucodental (SNS): Anatomía FDI, Índices, Periodoncia y Esterilización",
+          "url": "https://testsanidad.pages.dev/es-higienista-bucodental"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · SNS",
+          "title": "Oposiciones Técnico en Farmacia y Parafarmacia: Dispensación, Receta RD 1718/2010 y Formulación",
+          "url": "https://testsanidad.pages.dev/es-tecnico-farmacia-parafarmacia"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · SNS",
+          "title": "Oposiciones Matrona (Enfermería Obstétrico-Ginecológica): Embarazo, Parto, Puerperio y Lactancia",
+          "url": "https://testsanidad.pages.dev/es-eir-matrona-obstetrico-ginecologica"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · SNS",
+          "title": "Oposiciones Logopedia (SNS): Afasias, Disfagia Orofaríngea, Disfonías y Desarrollo del Lenguaje",
+          "url": "https://testsanidad.pages.dev/es-logopedia-oposiciones"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · SNS",
+          "title": "Oposiciones Terapia Ocupacional (SNS): Modelos MOHO/CMOP-E, Barthel, Lawton-Brody, Ortesis y Accesibilidad",
+          "url": "https://testsanidad.pages.dev/es-terapia-ocupacional-sns"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · SNS",
+          "title": "Oposiciones Óptica y Optometría: Refracción, Ametropías, Lentes Oftálmicas, Agudeza Visual y Contactología",
+          "url": "https://testsanidad.pages.dev/es-optica-optometria"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · SNS",
+          "title": "Oposiciones Nutrición Humana y Dietética: Valoración Nutricional, Dietoterapia y Soporte Enteral/Parenteral",
+          "url": "https://testsanidad.pages.dev/es-nutricion-humana-dietetica"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · SNS",
+          "title": "Oposiciones Técnico en Anatomía Patológica y Citodiagnóstico (TEAP): Fijación, Parafina, Tinciones e IHQ",
+          "url": "https://testsanidad.pages.dev/es-tecnico-anatomia-patologica-citodiagnostico"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · SNS",
+          "title": "Oposiciones Técnico en Radioterapia y Dosimetría (TSRD): LINAC, Braquiterapia, Radiobiología y ALARA",
+          "url": "https://testsanidad.pages.dev/es-tecnico-radioterapia-dosimetria"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · SNS",
+          "title": "Podología Clínica y Oposiciones SNS: Biomecánica, Marcha, Pie Diabético y Quiropodología",
+          "url": "https://testsanidad.pages.dev/es-podologia-clinica-oposiciones"
+        },
+        {
           "lang": "EN",
           "ambito": "United States",
           "title": "US NCLEX-RN Practice Test: Prioritization, Delegation, Labs & Safety (2026)",
@@ -1291,6 +1657,48 @@
           "ambito": "United States",
           "title": "US PTCB Pharmacy Technician (PTCE) Practice Test: Drugs, Federal Law & Calculations (2026)",
           "url": "https://testsanidad.pages.dev/en/us-ptcb-pharmacy-tech"
+        },
+        {
+          "lang": "EN",
+          "ambito": "United States",
+          "title": "US NCLEX-PN Practical Nursing Practice Test: Scope, Delegation, Pharmacology & Safety",
+          "url": "https://testsanidad.pages.dev/en/us-nclex-pn-practical-nursing"
+        },
+        {
+          "lang": "EN",
+          "ambito": "United States",
+          "title": "US CNA (Certified Nursing Assistant) Practice Test: OBRA, Resident Rights, ADLs & Safety",
+          "url": "https://testsanidad.pages.dev/en/us-cna-nurse-aide-exam"
+        },
+        {
+          "lang": "EN",
+          "ambito": "United States",
+          "title": "US MCAT Biological & Biochemical Foundations Practice Test: Enzymes, Metabolism & Physiology",
+          "url": "https://testsanidad.pages.dev/en/us-mcat-bio-biochem"
+        },
+        {
+          "lang": "EN",
+          "ambito": "United States",
+          "title": "US PANCE Physician Assistant Practice Test: Cardiology, Pulmonology, GI, MSK, EENT & ID",
+          "url": "https://testsanidad.pages.dev/en/us-pance-physician-assistant"
+        },
+        {
+          "lang": "EN",
+          "ambito": "United States",
+          "title": "US AACN CCRN Adult Critical Care Practice Test: Hemodynamics, Ventilation, ARDS, Sepsis & ABGs",
+          "url": "https://testsanidad.pages.dev/en/us-ccrn-critical-care-nursing"
+        },
+        {
+          "lang": "EN",
+          "ambito": "United States",
+          "title": "US Certified Phlebotomy Technician (CPT / NHA) Practice Test: Order of Draw, Additives & OSHA",
+          "url": "https://testsanidad.pages.dev/en/us-phlebotomy-cpt-exam"
+        },
+        {
+          "lang": "EN",
+          "ambito": "United States",
+          "title": "US Certified Clinical Medical Assistant (CCMA / NHA) Practice Test: EKG, Vitals, CLIA & HIPAA",
+          "url": "https://testsanidad.pages.dev/en/us-medical-assistant-ccma"
         }
       ]
     },
@@ -1313,8 +1721,8 @@
       "llms_url": "https://testidiomas.pages.dev/llms.txt",
       "feed_url": "https://testidiomas.pages.dev/feed.xml",
       "robots_url": "https://testidiomas.pages.dev/robots.txt",
-      "urls_count": 15,
-      "questions_count": 260,
+      "urls_count": 31,
+      "questions_count": 500,
       "language_hubs": [
         {
           "label": "TestIdiomas (ES)",
@@ -1379,6 +1787,66 @@
           "url": "https://testidiomas.pages.dev/es-portugues-caple-b1-b2"
         },
         {
+          "lang": "ES",
+          "ambito": "Inglés · A2",
+          "title": "Test Cambridge A2 Key (KET): Gramática Básica, Vocabulario Cotidiano e Inglés Funcional",
+          "url": "https://testidiomas.pages.dev/es-cambridge-a2-key-ket"
+        },
+        {
+          "lang": "ES",
+          "ambito": "Inglés · Negocios",
+          "title": "Test TOEIC Listening & Reading (Inglés de Negocios): Gramática Empresarial, Colocaciones y Vocabulario Corporativo",
+          "url": "https://testidiomas.pages.dev/es-toeic-listening-reading"
+        },
+        {
+          "lang": "ES",
+          "ambito": "Inglés · B1-C1",
+          "title": "Test Linguaskill Inglés (B1–C1): Use of English, Open Cloze, Colocaciones, Modales y Condicionales",
+          "url": "https://testidiomas.pages.dev/es-linguaskill-ingles"
+        },
+        {
+          "lang": "ES",
+          "ambito": "Inglés · B2",
+          "title": "Test Trinity ISE II (B2): Condicionales, Estilo Indirecto, Pasivas, Conectores y Vocabulario Académico",
+          "url": "https://testidiomas.pages.dev/es-trinity-ise-ii-b2"
+        },
+        {
+          "lang": "ES",
+          "ambito": "Chino · HSK 3-4",
+          "title": "Test Chino Mandarín HSK 3–4: Hanzi, Pinyin, Partículas 了/过/着, Estructuras 把/被 y Clasificadores",
+          "url": "https://testidiomas.pages.dev/es-chino-hsk-3-4"
+        },
+        {
+          "lang": "ES",
+          "ambito": "Japonés · N5-N4",
+          "title": "Test Japonés JLPT N5–N4: Hiragana, Katakana, Kanji Básicos, Partículas, Formas て/ない/た y Adjetivos い/な",
+          "url": "https://testidiomas.pages.dev/es-japones-jlpt-n5-n4"
+        },
+        {
+          "lang": "ES",
+          "ambito": "Inglés · A2-B2",
+          "title": "Test Oxford Test of English (A2–B2): Gramática Adaptativa, Phrasal Verbs, Conectores y Vocabulario Práctico",
+          "url": "https://testidiomas.pages.dev/es-oxford-test-of-english"
+        },
+        {
+          "lang": "ES",
+          "ambito": "Catalán / Valenciano · C1",
+          "title": "Test Catalán / Valenciano C1 (Suficiència / JQCV / DGPL): Pronoms Febles, Diacrítics, Ortografia, Per / Per a i Barbarismes",
+          "url": "https://testidiomas.pages.dev/es-catalan-valenciano-c1-suficiencia"
+        },
+        {
+          "lang": "ES",
+          "ambito": "Euskera · B2-C1",
+          "title": "Test Euskera B2-C1 (HABE / EGA): Deklinabidea, Aditza (Nor-Nori-Nork), Joskera y Lokailuak (2026)",
+          "url": "https://testidiomas.pages.dev/es-euskera-b2-c1-habe"
+        },
+        {
+          "lang": "ES",
+          "ambito": "Gallego · CELGA 3-4",
+          "title": "Test Gallego CELGA 3 y 4: Ortografía RAG, Pronome Átono, Contraccións e Léxico (2026)",
+          "url": "https://testidiomas.pages.dev/es-gallego-celga-3-4"
+        },
+        {
           "lang": "EN",
           "ambito": "Global · IELTS",
           "title": "IELTS Academic Practice Test: Band 7.5–9.0 Grammar, Collocations & Reading Logic (2026)",
@@ -1407,6 +1875,42 @@
           "ambito": "French · DELF/DALF",
           "title": "DELF B2 / DALF C1 French Practice Test (for English Speakers): Subjunctive & Syntax (2026)",
           "url": "https://testidiomas.pages.dev/en/delf-dalf-french-b2-c1"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Spanish · SIELE",
+          "title": "SIELE Spanish Exam Practice Test (for English Speakers): Ser/Estar, Subjunctive, Por/Para & Pronouns (2026)",
+          "url": "https://testidiomas.pages.dev/en/siele-spanish-exam"
+        },
+        {
+          "lang": "EN",
+          "ambito": "German · B2–C1",
+          "title": "Goethe-Zertifikat German B2 / C1 Practice Test (for English Speakers): Cases, Konjunktiv II, Passiv & Syntax (2026)",
+          "url": "https://testidiomas.pages.dev/en/goethe-german-b2-c1"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Italian · B1",
+          "title": "Italian CELI / CILS B1 Practice Test (for English Speakers): Past Tenses, Pronouns, Subjunctive & Prepositions (2026)",
+          "url": "https://testidiomas.pages.dev/en/italian-celi-cils-b1"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Portuguese · B1–B2",
+          "title": "Portuguese CELPE-Bras B1 / B2 Practice Test (for English Speakers): Subjunctive, Crase, Por/Para & Pronouns (2026)",
+          "url": "https://testidiomas.pages.dev/en/portuguese-celpe-bras-b1-b2"
+        },
+        {
+          "lang": "EN",
+          "ambito": "Korean · TOPIK I–II",
+          "title": "Korean TOPIK I & II Practice Test (for English Speakers): Hangul, Particles, Honorifics & Verb Endings (2026)",
+          "url": "https://testidiomas.pages.dev/en/korean-topik-1-2"
+        },
+        {
+          "lang": "EN",
+          "ambito": "English · PTE Academic",
+          "title": "PTE Academic English Practice Test: Academic Grammar, Collocations, Cloze & Discourse Markers (2026)",
+          "url": "https://testidiomas.pages.dev/en/pte-academic-english"
         }
       ]
     },
@@ -1429,8 +1933,8 @@
       "llms_url": "https://testestudios.pages.dev/llms.txt",
       "feed_url": "https://testestudios.pages.dev/feed.xml",
       "robots_url": "https://testestudios.pages.dev/robots.txt",
-      "urls_count": 12,
-      "questions_count": 200,
+      "urls_count": 28,
+      "questions_count": 440,
       "language_hubs": [
         {
           "label": "TestEstudios (ES)",
@@ -1489,6 +1993,66 @@
           "url": "https://testestudios.pages.dev/co-icfes-saber-11"
         },
         {
+          "lang": "ES",
+          "ambito": "España · PAU",
+          "title": "Test Selectividad PAU Matemáticas II: Análisis, Álgebra, Geometría 3D y Probabilidad",
+          "url": "https://testestudios.pages.dev/es-pau-matematicas-ii"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · PAU",
+          "title": "Test Selectividad PAU Física: Gravitación, Electromagnetismo, Ondas, Óptica y Cuántica",
+          "url": "https://testestudios.pages.dev/es-pau-fisica"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · PAU",
+          "title": "Test Selectividad PAU Lengua Castellana y Literatura II: Sintaxis, Morfología y Literatura s. XX",
+          "url": "https://testestudios.pages.dev/es-pau-lengua-castellana-literatura"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · PAU",
+          "title": "Test Selectividad PAU Inglés (Nivel B2): Gramática, Rephrasing, Phrasal Verbs y Vocabulario",
+          "url": "https://testestudios.pages.dev/es-pau-ingles"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · PAU",
+          "title": "Test Selectividad PAU Geografía de España: Relieve, Climas, Hidrografía, Demografía y UE",
+          "url": "https://testestudios.pages.dev/es-pau-geografia"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · PAU",
+          "title": "Test Selectividad PAU Matemáticas Aplicadas a las CCSS II: Matrices, Programación Lineal, Bayes e Inferencia",
+          "url": "https://testestudios.pages.dev/es-pau-matematicas-ccss"
+        },
+        {
+          "lang": "ES",
+          "ambito": "España · PAU",
+          "title": "Test Selectividad PAU Historia del Arte: Grecia, Roma, Románico, Gótico, Renacimiento, Barroco, Goya y Vanguardias",
+          "url": "https://testestudios.pages.dev/es-pau-historia-del-arte"
+        },
+        {
+          "lang": "ES",
+          "ambito": "Chile · PAES",
+          "title": "Simulacro PAES Chile Admisión Universitaria: Competencia Matemática M1 y Comprensión Lectora",
+          "url": "https://testestudios.pages.dev/cl-paes-admision-universidad"
+        },
+        {
+          "lang": "ES",
+          "ambito": "Perú · UNMSM",
+          "title": "Simulacro Examen de Admisión UNMSM (San Marcos) Perú: Razonamiento, Historia y Ciencias (2026)",
+          "url": "https://testestudios.pages.dev/pe-admision-san-marcos-unmsm"
+        },
+        {
+          "lang": "ES",
+          "ambito": "Argentina · CBC UBA",
+          "title": "Simulacro CBC UBA Ingreso Universitario Argentina: ICSE, IPC y Matemática (2026)",
+          "url": "https://testestudios.pages.dev/ar-cbc-uba-ingreso-universidad"
+        },
+        {
           "lang": "EN",
           "ambito": "USA · Digital SAT",
           "title": "US Digital SAT Practice Test: Reading, Writing & Math High-Yield Questions (2026)",
@@ -1505,6 +2069,42 @@
           "ambito": "USA · AP Exams",
           "title": "US AP Biology & AP Psychology Practice Test: High-Yield Exam Review (2026)",
           "url": "https://testestudios.pages.dev/en/us-ap-biology-psychology"
+        },
+        {
+          "lang": "EN",
+          "ambito": "USA · ACT",
+          "title": "ACT Practice Test: English, Math, Reading & Science Reasoning (2026)",
+          "url": "https://testestudios.pages.dev/en/us-act-practice-test"
+        },
+        {
+          "lang": "EN",
+          "ambito": "USA · AP Calculus AB",
+          "title": "AP Calculus AB Practice Exam: Limits, Derivatives, Integrals & Differential Equations (2026)",
+          "url": "https://testestudios.pages.dev/en/us-ap-calculus-ab"
+        },
+        {
+          "lang": "EN",
+          "ambito": "USA · AP U.S. History",
+          "title": "AP U.S. History (APUSH) Practice Test: Colonial Era to Cold War (2026)",
+          "url": "https://testestudios.pages.dev/en/us-ap-us-history"
+        },
+        {
+          "lang": "EN",
+          "ambito": "USA · GRE General",
+          "title": "GRE General Test Practice: Quantitative & Verbal Reasoning (2026)",
+          "url": "https://testestudios.pages.dev/en/us-gre-general-quant-verbal"
+        },
+        {
+          "lang": "EN",
+          "ambito": "USA · GMAT Focus",
+          "title": "GMAT Focus Edition Practice Test: Quant, Critical Reasoning & Data Insights (2026)",
+          "url": "https://testestudios.pages.dev/en/us-gmat-focus-edition"
+        },
+        {
+          "lang": "EN",
+          "ambito": "UK · GCSE",
+          "title": "UK GCSE Maths & Combined Science Revision Quiz: Core Higher & Foundation (2026)",
+          "url": "https://testestudios.pages.dev/en/uk-gcse-maths-science"
         }
       ]
     }

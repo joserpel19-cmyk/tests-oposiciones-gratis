@@ -386,6 +386,8 @@ def build_readme(portals: list[dict[str, Any]], totals: dict[str, Any], updated_
     lines: list[str] = [
         "# Tests y Oposiciones Gratis — Directorio de Portales",
         "",
+        "![Tests y Oposiciones Gratis](assets/banner.jpg)",
+        "",
         "> Directorio oficial y catálogo abierto de una red de **6 portales independientes de tests y simulacros gratuitos, sin registro y con explicaciones verificadas** para oposiciones, carnet de conducir DGT, sanidad (MIR/EIR/SNS), oficios y PRL, idiomas oficiales y acceso a la universidad (PAU/Selectividad).",
         "",
         f"![Portales](https://img.shields.io/badge/Portales-{totals['portals']}-0F172A?style=flat-square) "

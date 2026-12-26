@@ -2,7 +2,7 @@
 
 > Practica gratis el Examen MIR 2026–2027 (1.000 preguntas clínicas en 20 especialidades y 5 simulacros de 200 preguntas con netas +3/−1) además de Celador, TCAE, EIR y Leyes del SNS.
 
-[![Visitar TestSanidad](https://img.shields.io/badge/Abrir-TestSanidad-881337?style=flat-square)](https://testsanidad.pages.dev/) ![URLs](https://img.shields.io/badge/URLs-51-0F766E?style=flat-square) ![Preguntas](https://img.shields.io/badge/Preguntas-1444-1D4ED8?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN-374151?style=flat-square)
+[![Visitar TestSanidad](https://img.shields.io/badge/Abrir-TestSanidad-881337?style=flat-square)](https://testsanidad.pages.dev/) ![URLs](https://img.shields.io/badge/URLs-68-0F766E?style=flat-square) ![Preguntas](https://img.shields.io/badge/Preguntas-1699-1D4ED8?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN-374151?style=flat-square)
 
 ⬅️ [Volver al directorio principal](../README.md) · [Web oficial](https://testsanidad.pages.dev/) · [Sitemap XML](https://testsanidad.pages.dev/sitemap.xml) · [llms.txt](https://testsanidad.pages.dev/llms.txt) · [Feed RSS](https://testsanidad.pages.dev/feed.xml)
 
@@ -20,9 +20,9 @@
 - [Simulacro Completo Examen MIR #4 (200 preguntas · 20 especialidades — 2026–2027)](https://testsanidad.pages.dev/simulacro-mir-4)
 - [Simulacro Completo Examen MIR #5 (200 preguntas · 20 especialidades — 2026–2027)](https://testsanidad.pages.dev/simulacro-mir-5)
 
-## Bancos de práctica (43)
+## Bancos de práctica (60)
 
-### Español (`ES`) — 37 bancos
+### Español (`ES`) — 47 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -63,8 +63,18 @@
 | España · SNS | [Oposiciones Técnico en Imagen para el Diagnóstico y Medicina Nuclear (TSID / TER — 20 preguntas)](https://testsanidad.pages.dev/es-tecnico-imagen-diagnostico-rayos) |
 | España · SNS | [Oposiciones Fisioterapia Servicios de Salud (SNS): Biomecánica, Electroterapia y Neurología](https://testsanidad.pages.dev/es-fisioterapia-oposiciones-sns) |
 | España · TES | [Test Técnico en Emergencias Sanitarias (TES / Ambulancias): SVB, Trauma, Triaje START y RD 836/2012](https://testsanidad.pages.dev/es-tecnico-emergencias-sanitarias-tes) |
+| España · SNS | [Oposiciones Higienista Bucodental (SNS): Anatomía FDI, Índices, Periodoncia y Esterilización](https://testsanidad.pages.dev/es-higienista-bucodental) |
+| España · SNS | [Oposiciones Técnico en Farmacia y Parafarmacia: Dispensación, Receta RD 1718/2010 y Formulación](https://testsanidad.pages.dev/es-tecnico-farmacia-parafarmacia) |
+| España · SNS | [Oposiciones Matrona (Enfermería Obstétrico-Ginecológica): Embarazo, Parto, Puerperio y Lactancia](https://testsanidad.pages.dev/es-eir-matrona-obstetrico-ginecologica) |
+| España · SNS | [Oposiciones Logopedia (SNS): Afasias, Disfagia Orofaríngea, Disfonías y Desarrollo del Lenguaje](https://testsanidad.pages.dev/es-logopedia-oposiciones) |
+| España · SNS | [Oposiciones Terapia Ocupacional (SNS): Modelos MOHO/CMOP-E, Barthel, Lawton-Brody, Ortesis y Accesibilidad](https://testsanidad.pages.dev/es-terapia-ocupacional-sns) |
+| España · SNS | [Oposiciones Óptica y Optometría: Refracción, Ametropías, Lentes Oftálmicas, Agudeza Visual y Contactología](https://testsanidad.pages.dev/es-optica-optometria) |
+| España · SNS | [Oposiciones Nutrición Humana y Dietética: Valoración Nutricional, Dietoterapia y Soporte Enteral/Parenteral](https://testsanidad.pages.dev/es-nutricion-humana-dietetica) |
+| España · SNS | [Oposiciones Técnico en Anatomía Patológica y Citodiagnóstico (TEAP): Fijación, Parafina, Tinciones e IHQ](https://testsanidad.pages.dev/es-tecnico-anatomia-patologica-citodiagnostico) |
+| España · SNS | [Oposiciones Técnico en Radioterapia y Dosimetría (TSRD): LINAC, Braquiterapia, Radiobiología y ALARA](https://testsanidad.pages.dev/es-tecnico-radioterapia-dosimetria) |
+| España · SNS | [Podología Clínica y Oposiciones SNS: Biomecánica, Marcha, Pie Diabético y Quiropodología](https://testsanidad.pages.dev/es-podologia-clinica-oposiciones) |
 
-### English (`EN`) — 6 bancos
+### English (`EN`) — 13 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -74,6 +84,13 @@
 | United Kingdom | [UK MLA / PLAB 1 Clinical Practice Test: NICE Guidelines & NHS Scenarios (2026)](https://testsanidad.pages.dev/en/uk-plab-mla-clinical) |
 | United States | [US NREMT EMT Practice Test: Airway, Cardiology, Trauma, Medical & EMS Ops (2026)](https://testsanidad.pages.dev/en/us-nremt-emt-paramedic) |
 | United States | [US PTCB Pharmacy Technician (PTCE) Practice Test: Drugs, Federal Law & Calculations (2026)](https://testsanidad.pages.dev/en/us-ptcb-pharmacy-tech) |
+| United States | [US NCLEX-PN Practical Nursing Practice Test: Scope, Delegation, Pharmacology & Safety](https://testsanidad.pages.dev/en/us-nclex-pn-practical-nursing) |
+| United States | [US CNA (Certified Nursing Assistant) Practice Test: OBRA, Resident Rights, ADLs & Safety](https://testsanidad.pages.dev/en/us-cna-nurse-aide-exam) |
+| United States | [US MCAT Biological & Biochemical Foundations Practice Test: Enzymes, Metabolism & Physiology](https://testsanidad.pages.dev/en/us-mcat-bio-biochem) |
+| United States | [US PANCE Physician Assistant Practice Test: Cardiology, Pulmonology, GI, MSK, EENT & ID](https://testsanidad.pages.dev/en/us-pance-physician-assistant) |
+| United States | [US AACN CCRN Adult Critical Care Practice Test: Hemodynamics, Ventilation, ARDS, Sepsis & ABGs](https://testsanidad.pages.dev/en/us-ccrn-critical-care-nursing) |
+| United States | [US Certified Phlebotomy Technician (CPT / NHA) Practice Test: Order of Draw, Additives & OSHA](https://testsanidad.pages.dev/en/us-phlebotomy-cpt-exam) |
+| United States | [US Certified Clinical Medical Assistant (CCMA / NHA) Practice Test: EKG, Vitals, CLIA & HIPAA](https://testsanidad.pages.dev/en/us-medical-assistant-ccma) |
 
 ---
 

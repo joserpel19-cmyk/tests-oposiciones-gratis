@@ -2,7 +2,7 @@
 
 > Practica gratis tests de Oposiciones de Ingeniería del Estado (LCSP, Industriales, Caminos, Informática TIC, Telecomunicaciones), Constitución, Ley 39/40, TREBEP, CCSE y calculadora.
 
-[![Visitar LeyesYTest](https://img.shields.io/badge/Abrir-LeyesYTest-1E3A5F?style=flat-square)](https://leyesytest.pages.dev/) ![URLs](https://img.shields.io/badge/URLs-44-0F766E?style=flat-square) ![Preguntas](https://img.shields.io/badge/Preguntas-620-1D4ED8?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN-374151?style=flat-square)
+[![Visitar LeyesYTest](https://img.shields.io/badge/Abrir-LeyesYTest-1E3A5F?style=flat-square)](https://leyesytest.pages.dev/) ![URLs](https://img.shields.io/badge/URLs-61-0F766E?style=flat-square) ![Preguntas](https://img.shields.io/badge/Preguntas-875-1D4ED8?style=flat-square) ![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%C2%B7%20EN-374151?style=flat-square)
 
 ⬅️ [Volver al directorio principal](../README.md) · [Web oficial](https://leyesytest.pages.dev/) · [Sitemap XML](https://leyesytest.pages.dev/sitemap.xml) · [llms.txt](https://leyesytest.pages.dev/llms.txt) · [Feed RSS](https://leyesytest.pages.dev/feed.xml)
 
@@ -19,9 +19,9 @@
 | `EN` | [Negative-Marking Exam Score Calculator (1/3, 1/4, 1/2)](https://leyesytest.pages.dev/en/exam-score-calculator) | Free multiple-choice exam score calculator with negative marking (1/3, 1/4, 1/2 penalty or none). Computes net score, 0–10 grade, and percentage instantly. |
 | `ES` | [Oposiciones de Ingeniería del Estado (AGE): Tests Gratis 2026](https://leyesytest.pages.dev/oposiciones-ingenieria-estado) | Practica gratis tests de oposiciones de Ingeniería del Estado (A1/A2/C1): LCSP obras, Industriales (REBT y RSCIEI 2025), Informática (ENS/ENI/Software), Caminos (Código Estructural) y Telecomunicaciones. |
 
-## Bancos de práctica (39)
+## Bancos de práctica (56)
 
-### Español (`ES`) — 32 bancos
+### Español (`ES`) — 43 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -57,8 +57,19 @@
 | España | [Oposiciones Policía Local España: LRBRL 7/1985, Art. 53 LO 2/1986, Tráfico Urbano y Delitos Viales](https://leyesytest.pages.dev/es-oposiciones-policia-local-espana) |
 | España · Educación | [Oposiciones Educación (Maestros y Secundaria): LOMLOE, Currículo, DUA, Evaluación y Centros](https://leyesytest.pages.dev/es-oposiciones-maestros-lomloe) |
 | España | [Test Derecho Penal y Código Penal (LO 10/1995): Teoría del Delito, Penas y Delitos Públicos](https://leyesytest.pages.dev/es-derecho-penal-codigo-penal) |
+| España · AGE | [Oposiciones Cuerpo General Administrativo del Estado (C1): CE, Ley 39/2015, Ley 40/2015, TREBEP y Presupuestos](https://leyesytest.pages.dev/es-oposiciones-administrativo-age-c1) |
+| España · Justicia | [Oposiciones Gestión Procesal y Administrativa (A2): LOPJ, LEC, LECrim, Registro Civil y Oficina Judicial](https://leyesytest.pages.dev/es-oposiciones-gestion-procesal-justicia) |
+| España · AEAT | [Oposiciones Técnico de Hacienda (A2): LGT 58/2003, IRPF, IVA, Impuesto sobre Sociedades y PGC](https://leyesytest.pages.dev/es-oposiciones-tecnico-hacienda-a2) |
+| España · AGE | [Ingeniería Naval y Oceánica del Estado (A1/A2): SOLAS, MARPOL, Estabilidad, Arquitectura Naval y LNM](https://leyesytest.pages.dev/es-ingenieria-navales-oceanicos-age) |
+| España · ITSS | [Oposiciones Subinspectores Laborales (Empleo y Seguridad Social): Ley 23/2015 ITSS, LISOS, ET y Actas](https://leyesytest.pages.dev/es-subinspector-trabajo-seguridad-social) |
+| España · Medio Ambiente | [Oposiciones Agentes Medioambientales y Forestales: Ley de Montes, Patrimonio Natural, Incendios, Caza y Pesca](https://leyesytest.pages.dev/es-oposiciones-agente-medioambiental-forestal) |
+| España · Entidades Locales | [Oposiciones Ayuntamientos: Ley 7/1985 (LBRL), Órganos Municipales, Competencias y Bienes Locales](https://leyesytest.pages.dev/es-ley-bases-regimen-local-7-1985) |
+| España · Unión Europea | [Derecho de la Unión Europea e Instituciones: TUE, TFUE, Parlamento, Comisión, Consejo, TJUE y Fuentes](https://leyesytest.pages.dev/es-derecho-union-europea-instituciones) |
+| España · Derecho Laboral | [Estatuto de los Trabajadores (RDLeg 2/2015): Contratos, Periodo de Prueba, Jornada, Vacaciones, Despido y Representación](https://leyesytest.pages.dev/es-estatuto-trabajadores-derecho-laboral) |
+| España | [Test Ley de Enjuiciamiento Civil (Ley 1/2000): Juicio Ordinario, Verbal, Recursos y Ejecución](https://leyesytest.pages.dev/es-ley-enjuiciamiento-civil-lec) |
+| España | [Test Ley de Enjuiciamiento Criminal (LECrim): Detención, Prisión Provisional, Sumario, Abreviado y Habeas Corpus](https://leyesytest.pages.dev/es-ley-enjuiciamiento-criminal-lecrim) |
 
-### English (`EN`) — 7 bancos
+### English (`EN`) — 13 bancos
 
 | Ámbito / Categoría | Test / Simulacro |
 | :--- | :--- |
@@ -69,6 +80,12 @@
 | United States | [US FINRA SIE Practice Test: Capital Markets, Securities, Risks & Regulations (2026)](https://leyesytest.pages.dev/en/us-finra-sie-finance) |
 | United States | [US National Real Estate License Practice Test: Property, Agency, Fair Housing & Finance (2026)](https://leyesytest.pages.dev/en/us-real-estate-license) |
 | Australia | [Australian Citizenship Practice Test (Our Common Bond Official Resource — 2026)](https://leyesytest.pages.dev/en/au-citizenship-common-bond) |
+| United States | [US Notary Public Practice Test: Acknowledgments, Jurats, Journal & Identity Rules (2026)](https://leyesytest.pages.dev/en/us-notary-public-exam) |
+| United States | [US Bar Exam MBE Practice Test: Contracts (Common Law & UCC Art. 2) & Torts (2026)](https://leyesytest.pages.dev/en/us-mbe-contracts-torts) |
+| United States | [FINRA Series 7 Practice Test: Securities, Munis, Options, Margin & Suitability (2026)](https://leyesytest.pages.dev/en/us-series-7-securities) |
+| United States | [US CPA REG Practice Test: Federal Taxation, Property, Circular 230 Ethics & Business Law (2026)](https://leyesytest.pages.dev/en/us-cpa-reg-ethics-tax) |
+| United States | [US Life & Health Insurance Producer License Practice Test: Policies, Annuities & Regulations (2026)](https://leyesytest.pages.dev/en/us-insurance-producer-license) |
+| New Zealand | [New Zealand Citizenship & Civics Practice Test: Te Tiriti, Parliament, MMP & Bill of Rights (2026)](https://leyesytest.pages.dev/en/nz-citizenship-knowledge) |
 
 ---
 
